@@ -5,7 +5,7 @@ mod imp {
     };
 
     #[derive(Debug, CompositeTemplate)]
-    #[template(resource = "/com/github/flxzt/rnote/ui/markerpage.ui")]
+    #[template(resource = "/com/github/flxzt/rnote/ui/penssidebar/markerpage.ui")]
     pub struct MarkerPage {
         #[template_child]
         pub width_resetbutton: TemplateChild<Button>,
