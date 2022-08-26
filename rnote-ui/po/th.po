@@ -1,0 +1,1338 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the rnote package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: rnote\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2022-07-27 09:21+0200\n"
+"PO-Revision-Date: 2022-08-22 08:17+0000\n"
+"Last-Translator: Archer Allstars <95kreaninw95@gmail.com>\n"
+"Language-Team: Thai <https://hosted.weblate.org/projects/rnote/repo/th/>\n"
+"Language: th\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Weblate 4.14-dev\n"
+
+#: rnote-ui/data/app.desktop.in.in:5 rnote-ui/data/app.metainfo.xml.in.in:9
+#: rnote-ui/src/dialogs.rs:23
+msgid "Sketch and take handwritten notes"
+msgstr "วาดและจดโน๊ตด้วยปากกา"
+
+#. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
+#: rnote-ui/data/app.desktop.in.in:15
+msgid "Gnome;GTK;Office;Graphics;Notes;"
+msgstr "โนม;จีทีเค;ออฟฟิศ;กราฟิก;โน๊ต;"
+
+#: rnote-ui/data/app.desktop.in.in:20
+msgid "New Window"
+msgstr "หน้าต่างใหม่"
+
+#: rnote-ui/data/app.metainfo.xml.in.in:21
+msgid ""
+"Rnote is a vector-based drawing app for sketching, handwritten notes and to "
+"annotate documents and pictures."
+msgstr ""
+"อาร์โน๊ตเป็นแอปวาดรูปแบบเวกเตอร์ สำหรับการร่างเส้นและจดโน๊ตด้วยปากกา "
+"และยังสามารถใช้งานเพื่อใส่คำอธิบายประกอบเอกสารและรูปภาพต่าง ๆ ได้อีกด้วย"
+
+#: rnote-ui/data/app.metainfo.xml.in.in:24
+msgid ""
+"Disclaimer: The file format is still unstable. It might change and break "
+"compatibility between versions."
+msgstr ""
+"หมายเหตุ: ฟอร์แมตไฟล์ยังไม่เสถียร "
+"อาจมีการเปลี่ยนแปลงและไม่สามารถใช้งานข้ามเวอร์ชั่นได้"
+
+#: rnote-ui/data/app.metainfo.xml.in.in:32
+msgid "Main window in light colors"
+msgstr "หน้าต่างหลักธีมสว่าง"
+
+#: rnote-ui/data/app.metainfo.xml.in.in:36
+msgid "Main window in dark colors"
+msgstr "หน้าต่างหลักธีมมืด"
+
+#: rnote-ui/data/app.metainfo.xml.in.in:40
+msgid "A PDF annotation"
+msgstr "การใส่คำอธิบายประกอบ PDF"
+
+#: rnote-ui/data/app.metainfo.xml.in.in:44
+msgid "A selection"
+msgstr "การเลือก"
+
+#: rnote-ui/data/ui/appmenu.ui:24
+msgid "Developer mode"
+msgstr "โหมดนักพัฒนา"
+
+#: rnote-ui/data/ui/appmenu.ui:29
+msgid "Developer menu"
+msgstr "เมนูสำหรับนักพัฒนา"
+
+#: rnote-ui/data/ui/appmenu.ui:34
+msgid "Visual debugging"
+msgstr "แก้ไขปัญหาการแสดงผล"
+
+#: rnote-ui/data/ui/appmenu.ui:38 rnote-ui/src/dialogs.rs:877
+msgid "Export engine state"
+msgstr "ส่งออกสภาพของเอนจิน"
+
+#: rnote-ui/data/ui/appmenu.ui:42 rnote-ui/src/dialogs.rs:931
+msgid "Export engine config"
+msgstr "ส่งออกการตั้งค่าเอนจิน"
+
+#: rnote-ui/data/ui/appmenu.ui:50
+msgid "Keyboard shortcuts"
+msgstr "คีย์ลัด"
+
+#: rnote-ui/data/ui/appmenu.ui:54
+msgid "Donate 💝"
+msgstr "บริจาค 💝"
+
+#: rnote-ui/data/ui/appmenu.ui:58
+msgid "About Rnote"
+msgstr "เกี่ยวกับอาร์โน๊ต"
+
+#: rnote-ui/data/ui/appmenu.ui:89
+msgid "Sidebar on the left side"
+msgstr "แถบข้างอยู่ด้านซ้าย"
+
+#: rnote-ui/data/ui/appmenu.ui:98
+msgid "Sidebar on the right side"
+msgstr "แถบข้างอยู่ด้านขวา"
+
+#: rnote-ui/data/ui/appmenu.ui:108
+msgid "Toggle fullscreen"
+msgstr "สลับโหมดเต็มหน้าจอ"
+
+#: rnote-ui/data/ui/appmenu.ui:121
+msgid "Use system colors preference"
+msgstr "ใช้การตั้งค่าธีมตามระบบ"
+
+#: rnote-ui/data/ui/appmenu.ui:135
+msgid "Use light colors"
+msgstr "ใช้ธีมสว่าง"
+
+#: rnote-ui/data/ui/appmenu.ui:150
+msgid "Use dark colors"
+msgstr "ใช้ธีมมืด"
+
+#: rnote-ui/data/ui/appwindow.ui:67 rnote-ui/data/ui/mainheader.ui:77
+#: rnote-ui/data/ui/penssidebar/penssidebar.ui:18
+msgid "Brush"
+msgstr "พู่กัน"
+
+#: rnote-ui/data/ui/appwindow.ui:74 rnote-ui/data/ui/mainheader.ui:84
+#: rnote-ui/data/ui/penssidebar/penssidebar.ui:34
+msgid "Shaper"
+msgstr "รูปทรง"
+
+#: rnote-ui/data/ui/appwindow.ui:82 rnote-ui/data/ui/mainheader.ui:92
+#: rnote-ui/data/ui/penssidebar/penssidebar.ui:50
+msgid "Typewriter"
+msgstr "พิมพ์ตัวอักษร"
+
+#: rnote-ui/data/ui/appwindow.ui:90 rnote-ui/data/ui/mainheader.ui:100
+#: rnote-ui/data/ui/penssidebar/penssidebar.ui:66
+msgid "Eraser"
+msgstr "ยางลบ"
+
+#: rnote-ui/data/ui/appwindow.ui:98 rnote-ui/data/ui/mainheader.ui:108
+#: rnote-ui/data/ui/penssidebar/penssidebar.ui:82
+msgid "Selector"
+msgstr "รูปแบบการเลือก"
+
+#: rnote-ui/data/ui/appwindow.ui:106 rnote-ui/data/ui/mainheader.ui:116
+#: rnote-ui/data/ui/penssidebar/penssidebar.ui:98
+msgid "Tools"
+msgstr "เครื่องมือต่าง ๆ"
+
+#: rnote-ui/data/ui/appwindow.ui:163
+msgid "Add page"
+msgstr "เพิ่มหน้าใหม่"
+
+#: rnote-ui/data/ui/appwindow.ui:175
+msgid "Resize document to fit the strokes"
+msgstr "ปรับขนาดของเอกสารให้พอดีกับลายเส้น"
+
+#: rnote-ui/data/ui/appwindow.ui:191
+msgid "Return to the origin page"
+msgstr "กลับไปหน้าแรก"
+
+#: rnote-ui/data/ui/appwindow.ui:204
+msgid "Undo"
+msgstr "เลิกทำ"
+
+#: rnote-ui/data/ui/appwindow.ui:217
+msgid "Redo"
+msgstr "ทำซ้ำ"
+
+#: rnote-ui/data/ui/appwindow.ui:396
+msgid "Close the folded flap"
+msgstr "ปิดแถบหน้าต่างด้านข้าง"
+
+#: rnote-ui/data/ui/appwindow.ui:413
+msgid "Workspace"
+msgstr "พื้นที่ทำงาน"
+
+#: rnote-ui/data/ui/appwindow.ui:424
+msgid "Settings"
+msgstr "การตั้งค่า"
+
+#: rnote-ui/data/ui/canvasmenu.ui:24
+msgid "Draw with touch input"
+msgstr "วาดด้วยการทัช"
+
+#: rnote-ui/data/ui/canvasmenu.ui:29
+msgid "Document layout"
+msgstr "รูปแบบเอกสาร"
+
+#: rnote-ui/data/ui/canvasmenu.ui:32
+msgid "Fixed size"
+msgstr "ตามขนาดที่กำหนด"
+
+#: rnote-ui/data/ui/canvasmenu.ui:37
+msgid "Continuous vertical"
+msgstr "แบบต่อเนื่องไปเรื่อย ๆ ในแนวตั้ง"
+
+#: rnote-ui/data/ui/canvasmenu.ui:42
+msgid "Infinite"
+msgstr "ไม่จำกัดขนาด"
+
+#: rnote-ui/data/ui/canvasmenu.ui:49
+msgid "Show format borders"
+msgstr "แสดงขอบเขตของหน้ากระดาษ"
+
+#: rnote-ui/data/ui/canvasmenu.ui:54
+msgid "Pen sounds"
+msgstr "จำลองเสียงปากกา"
+
+#: rnote-ui/data/ui/canvasmenu.ui:59 rnote-ui/data/ui/dialogs.ui:427
+msgid "Clear document"
+msgstr "ล้างเอกสาร"
+
+#: rnote-ui/data/ui/canvasmenu.ui:65 rnote-ui/data/ui/dialogs.ui:24
+msgid "New"
+msgstr "ใหม่"
+
+#: rnote-ui/data/ui/canvasmenu.ui:69 rnote-ui/data/ui/dialogs.ui:88
+#: rnote-ui/data/ui/filerow.ui:58 rnote-ui/src/dialogs.rs:487
+msgid "Open"
+msgstr "เปิด"
+
+#: rnote-ui/data/ui/canvasmenu.ui:73
+msgid "Save"
+msgstr "บันทึก"
+
+#: rnote-ui/data/ui/canvasmenu.ui:77 rnote-ui/src/dialogs.rs:527
+msgid "Save as"
+msgstr "บันทึกที่"
+
+#: rnote-ui/data/ui/canvasmenu.ui:81
+msgid "Print"
+msgstr "พิมพ์"
+
+#: rnote-ui/data/ui/canvasmenu.ui:85 rnote-ui/src/dialogs.rs:584
+msgid "Import file"
+msgstr "นำเข้าไฟล์"
+
+#: rnote-ui/data/ui/canvasmenu.ui:89
+msgid "Export…"
+msgstr "ส่งออก…"
+
+#: rnote-ui/data/ui/canvasmenu.ui:91
+msgid "Export selection as SVG"
+msgstr "ส่งออกส่วนที่เลือกไว้ไปเป็นไฟล์ SVG"
+
+#: rnote-ui/data/ui/canvasmenu.ui:95
+msgid "Export selection as PNG"
+msgstr "ส่งออกส่วนที่เลือกไว้ไปเป็นไฟล์ PNG"
+
+#: rnote-ui/data/ui/canvasmenu.ui:99
+msgid "Export document as SVG"
+msgstr "ส่งออกเอกสารไปเป็นไฟล์ SVG"
+
+#: rnote-ui/data/ui/canvasmenu.ui:103
+msgid "Export document as PDF"
+msgstr "ส่งออกเอกสารไปเป็นไฟล์ PDF"
+
+#: rnote-ui/data/ui/canvasmenu.ui:107
+msgid "Export document as Xournal++ .xopp"
+msgstr "ส่งออกเอกสารไปเป็นไฟล์ของ Xournal++ .xopp"
+
+#: rnote-ui/data/ui/canvasmenu.ui:134
+msgid "Zoom out"
+msgstr "ซูมออก"
+
+#: rnote-ui/data/ui/canvasmenu.ui:143
+msgid "Reset the zoom"
+msgstr "รีเซ็ตการซูม"
+
+#: rnote-ui/data/ui/canvasmenu.ui:150
+msgid "Zoom in"
+msgstr "ซูมเข้า"
+
+#: rnote-ui/data/ui/canvasmenu.ui:162
+msgid "Zoom to fit page width"
+msgstr "ซูมให้พอดีกับความกว้างของหน้ากระดาษ"
+
+#: rnote-ui/data/ui/colorpicker.ui:61
+#: rnote-ui/data/ui/penssidebar/typewriterpage.ui:66
+#: rnote-ui/src/dialogs.rs:376
+msgid "Select"
+msgstr "เลือก"
+
+#: rnote-ui/data/ui/dialogs.ui:7 rnote-ui/data/ui/mainheader.ui:18
+msgid "New document"
+msgstr "เอกสารใหม่"
+
+#: rnote-ui/data/ui/dialogs.ui:8
+msgid "Creating a new document erases any unsaved changes. Are you sure?"
+msgstr ""
+"การสร้างเอกสารใหม่จะลบการเปลี่ยนแปลงที่ยังไม่ได้บันทึกทั้งหมด "
+"คุณแน่ใจหรือไม่?"
+
+#: rnote-ui/data/ui/dialogs.ui:11 rnote-ui/data/ui/dialogs.ui:43
+#: rnote-ui/data/ui/dialogs.ui:75 rnote-ui/data/ui/dialogs.ui:107
+#: rnote-ui/data/ui/dialogs.ui:286 rnote-ui/data/ui/dialogs.ui:431
+#: rnote-ui/data/ui/penssidebar/typewriterpage.ui:54
+#: rnote-ui/src/dialogs.rs:377 rnote-ui/src/dialogs.rs:488
+#: rnote-ui/src/dialogs.rs:528 rnote-ui/src/dialogs.rs:588
+#: rnote-ui/src/dialogs.rs:625 rnote-ui/src/dialogs.rs:677
+#: rnote-ui/src/dialogs.rs:729 rnote-ui/src/dialogs.rs:780
+#: rnote-ui/src/dialogs.rs:831 rnote-ui/src/dialogs.rs:881
+#: rnote-ui/src/dialogs.rs:935 rnote-ui/src/workspacebrowser/filerow.rs:233
+msgid "Cancel"
+msgstr "ยกเลิก"
+
+#: rnote-ui/data/ui/dialogs.ui:16 rnote-ui/data/ui/dialogs.ui:48
+#: rnote-ui/data/ui/dialogs.ui:80
+msgid "Save current document as"
+msgstr "บันทึกเอกสารนี้ที่"
+
+#: rnote-ui/data/ui/dialogs.ui:39
+msgid "Quit Application"
+msgstr "ออกจากแอปพลิเคชัน"
+
+#: rnote-ui/data/ui/dialogs.ui:40
+msgid "Any unsaved changes will be lost. Do you want to quit anyways?"
+msgstr ""
+"การเปลี่ยนแปลงที่ยังไม่ได้บันทึกทั้งหมดจะหายไป "
+"คุณยังต้องการที่จะออกอยู่หรือไม่?"
+
+#: rnote-ui/data/ui/dialogs.ui:56
+msgid "Quit"
+msgstr "ออก"
+
+#: rnote-ui/data/ui/dialogs.ui:71
+msgid "Open File"
+msgstr "เปิดไฟล์"
+
+#: rnote-ui/data/ui/dialogs.ui:72
+msgid "Opening this file overwrites any unsaved changes."
+msgstr "การเปิดไฟล์นี้ จะเขียนทับการเปลี่ยนแปลงที่ยังไม่ได้บันทึกทั้งหมด"
+
+#: rnote-ui/data/ui/dialogs.ui:104
+msgid "Import PDF"
+msgstr "นำเข้า PDF"
+
+#: rnote-ui/data/ui/dialogs.ui:112 rnote-ui/src/dialogs.rs:587
+msgid "Import"
+msgstr "นำเข้า"
+
+#: rnote-ui/data/ui/dialogs.ui:176
+msgid "PDF import preferences"
+msgstr "ตั้งค่าการนำเข้า PDF"
+
+#: rnote-ui/data/ui/dialogs.ui:210
+msgid "Pages type"
+msgstr "ประเภทของหน้ากระดาษ"
+
+#: rnote-ui/data/ui/dialogs.ui:211
+msgid "Set whether PDFs should be imported as vector or bitmap images"
+msgstr "ตั้งเพื่อกำหนดว่าจะนำเข้าไฟล์ PDF เป็นรูปแบบเวกเตอร์หรือบิตแมพ"
+
+#: rnote-ui/data/ui/dialogs.ui:223
+msgid "Vector"
+msgstr "เวกเตอร์"
+
+#: rnote-ui/data/ui/dialogs.ui:230
+msgid "Bitmap"
+msgstr "บิตแมพ"
+
+#: rnote-ui/data/ui/dialogs.ui:239
+msgid "Page width (%)"
+msgstr "ความกว้างหน้ากระดาษ (%)"
+
+#: rnote-ui/data/ui/dialogs.ui:240
+msgid "Set the width of imported PDF's in percentage to the format width"
+msgstr ""
+"ตั้งความกว้างของไฟล์ PDF ที่นำเข้ามา "
+"เป็นเปอร์เซ็นต์อิงจากความกว้างของหน้ากระดาษ"
+
+#: rnote-ui/data/ui/dialogs.ui:260
+msgid "Page spacing"
+msgstr "ระยะห่างหน้ากระดาษ"
+
+#: rnote-ui/data/ui/dialogs.ui:261
+msgid "How PDF pages are spaced"
+msgstr "การเว้นระยะห่างหน้ากระดาษของไฟล์ PDF"
+
+#: rnote-ui/data/ui/dialogs.ui:265
+msgid "Continuous"
+msgstr "แบบต่อเนื่อง"
+
+#: rnote-ui/data/ui/dialogs.ui:266
+msgid "One per document page"
+msgstr "หน้าต่อหน้า"
+
+#: rnote-ui/data/ui/dialogs.ui:283 rnote-ui/data/ui/workspacebrowser.ui:147
+msgid "Edit workspace"
+msgstr "แก้ไขพื้นที่ทำงาน"
+
+#: rnote-ui/data/ui/dialogs.ui:291 rnote-ui/data/ui/settingspanel.ui:210
+#: rnote-ui/src/workspacebrowser/filerow.rs:235
+msgid "Apply"
+msgstr "นำไปใช้"
+
+#: rnote-ui/data/ui/dialogs.ui:333
+msgid "Name"
+msgstr "ชื่อ"
+
+#: rnote-ui/data/ui/dialogs.ui:334
+msgid "Change the workspace name"
+msgstr "เปลี่ยนชื่อของพื้นที่ทำงานนี้"
+
+#: rnote-ui/data/ui/dialogs.ui:347
+msgid "Icon"
+msgstr "ไอค่อน"
+
+#: rnote-ui/data/ui/dialogs.ui:348
+msgid "Change the workspace icon"
+msgstr "เปลี่ยนไอค่อนของพื้นที่ทำงานนี้"
+
+#: rnote-ui/data/ui/dialogs.ui:367 rnote-ui/data/ui/settingspanel.ui:226
+msgid "Color"
+msgstr "สี"
+
+#: rnote-ui/data/ui/dialogs.ui:368
+msgid "Change the workspace color"
+msgstr "เปลี่ยนสีของพื้นที่ทำงานนี้"
+
+#: rnote-ui/data/ui/dialogs.ui:381
+msgid "Directory"
+msgstr "ไดเรกทอรี"
+
+#: rnote-ui/data/ui/dialogs.ui:382
+msgid "Change the workspace directory"
+msgstr "เปลี่ยนไดเรกทอรีของพื้นที่ทำงานนี้"
+
+#: rnote-ui/data/ui/dialogs.ui:391 rnote-ui/src/dialogs.rs:437
+msgid "- no directory selected -"
+msgstr "- ไม่มีไดเรกทอรีที่เลือกไว้ -"
+
+#: rnote-ui/data/ui/dialogs.ui:405 rnote-ui/src/dialogs.rs:373
+msgid "Change workspace directory"
+msgstr "เปลี่ยนไดเรกทอรีของพื้นที่ทำงาน"
+
+#: rnote-ui/data/ui/dialogs.ui:428
+msgid "This clears the entire document. Please confirm."
+msgstr "การทำสิ่งนี้ จะล้างเอกสารทั้งฉบับ โปรดยืนยัน"
+
+#: rnote-ui/data/ui/dialogs.ui:436
+msgid "Clear"
+msgstr "ล้าง"
+
+#: rnote-ui/data/ui/filerow.ui:62 rnote-ui/src/workspacebrowser/filerow.rs:238
+msgid "Rename"
+msgstr "ตั้งชื่อใหม่"
+
+#: rnote-ui/data/ui/filerow.ui:66
+msgid "Move into trash"
+msgstr "ย้ายลงสู่ถังขยะ"
+
+#: rnote-ui/data/ui/mainheader.ui:19
+msgid "Draft"
+msgstr "ฉบับร่าง"
+
+#: rnote-ui/data/ui/mainheader.ui:37
+msgid "Save document"
+msgstr "บันทึกเอกสาร"
+
+#: rnote-ui/data/ui/penshortcutrow.ui:8
+msgid "perm."
+msgstr "ถาวร"
+
+#: rnote-ui/data/ui/settingspanel.ui:41
+msgid "General"
+msgstr "ทั่วไป"
+
+#: rnote-ui/data/ui/settingspanel.ui:44
+msgid "Autosave"
+msgstr "บันทึกอัตโนมัติ"
+
+#: rnote-ui/data/ui/settingspanel.ui:45
+msgid "Enable or disable autosave"
+msgstr "เปิดหรือปิดโหมดบันทึกอัตโนมัติ"
+
+#: rnote-ui/data/ui/settingspanel.ui:55
+msgid "Autosave interval (secs)"
+msgstr "ช่วงเวลาในการบันทึกอัตโนมัติ (วินาที)"
+
+#: rnote-ui/data/ui/settingspanel.ui:56
+msgid "Set the autosave interval in seconds"
+msgstr "ตั้งช่วงเวลาในการบันทึกอัตโนมัติเป็นวินาที"
+
+#: rnote-ui/data/ui/settingspanel.ui:76
+msgid "Format border color"
+msgstr "สีขอบเขตของหน้ากระดาษ"
+
+#: rnote-ui/data/ui/settingspanel.ui:77
+msgid "Set the format border color"
+msgstr "ตั้งค่าสีขอบเขตของหน้ากระดาษ"
+
+#: rnote-ui/data/ui/settingspanel.ui:97
+msgid "Page format"
+msgstr "ตั้งค่าหน้ากระดาษ"
+
+#: rnote-ui/data/ui/settingspanel.ui:100
+msgid "Format"
+msgstr "ขนาด"
+
+#: rnote-ui/data/ui/settingspanel.ui:101
+msgid "Choose a format"
+msgstr "เลือกขนาด"
+
+#: rnote-ui/data/ui/settingspanel.ui:105
+msgid "A6"
+msgstr "A6"
+
+#: rnote-ui/data/ui/settingspanel.ui:106
+msgid "A5"
+msgstr "A5"
+
+#: rnote-ui/data/ui/settingspanel.ui:107
+msgid "A4"
+msgstr "A4"
+
+#: rnote-ui/data/ui/settingspanel.ui:108
+msgid "A3"
+msgstr "A3"
+
+#: rnote-ui/data/ui/settingspanel.ui:109
+msgid "A2"
+msgstr "A2"
+
+#: rnote-ui/data/ui/settingspanel.ui:110
+msgid "US letter"
+msgstr "US letter (8.5 x 11 นิ้ว)"
+
+#: rnote-ui/data/ui/settingspanel.ui:111
+msgid "US legal"
+msgstr "US legal (8.5 x 14 นิ้ว)"
+
+#: rnote-ui/data/ui/settingspanel.ui:112
+msgid "Custom"
+msgstr "กำหนดเอง"
+
+#: rnote-ui/data/ui/settingspanel.ui:120
+msgid "Orientation"
+msgstr "ทิศทางของหน้ากระดาษ"
+
+#: rnote-ui/data/ui/settingspanel.ui:121
+msgid "Set the format orientation"
+msgstr "ตั้งทิศทางของหน้ากระดาษ"
+
+#: rnote-ui/data/ui/settingspanel.ui:133
+msgid "Portrait"
+msgstr "แนวตั้ง"
+
+#: rnote-ui/data/ui/settingspanel.ui:139
+msgid "Landscape"
+msgstr "แนวนอน"
+
+#: rnote-ui/data/ui/settingspanel.ui:149
+msgid "Width"
+msgstr "กว้าง"
+
+#: rnote-ui/data/ui/settingspanel.ui:150
+msgid "Set the format width"
+msgstr "ตั้งความกว้างของหน้ากระดาษ"
+
+#: rnote-ui/data/ui/settingspanel.ui:163
+msgid "Height"
+msgstr "สูง"
+
+#: rnote-ui/data/ui/settingspanel.ui:164
+msgid "Set the format height"
+msgstr "ตั้งความสูงของหน้ากระดาษ"
+
+#: rnote-ui/data/ui/settingspanel.ui:177
+msgid "DPI"
+msgstr "DPI"
+
+#: rnote-ui/data/ui/settingspanel.ui:178
+msgid "Set the DPI (dots per inch). Defaults to 96"
+msgstr "ตั้งค่า DPI (จำนวนจุดต่อตารางนิ้ว) ค่าเริ่มต้นคือ 96"
+
+#: rnote-ui/data/ui/settingspanel.ui:201
+msgid "Revert"
+msgstr "คืนค่าเริ่มต้น"
+
+#: rnote-ui/data/ui/settingspanel.ui:223
+msgid "Document background"
+msgstr "พื้นหลังของเอกสาร"
+
+#: rnote-ui/data/ui/settingspanel.ui:227
+msgid "Set the background color"
+msgstr "ตั้งสีพื้นหลัง"
+
+#: rnote-ui/data/ui/settingspanel.ui:244
+msgid "Pattern"
+msgstr "ลวดลาย"
+
+#: rnote-ui/data/ui/settingspanel.ui:245
+msgid "Choose a background pattern"
+msgstr "เลือกลวดลายของพื้นหลัง"
+
+#: rnote-ui/data/ui/settingspanel.ui:249
+msgid "None"
+msgstr "ไม่มี"
+
+#: rnote-ui/data/ui/settingspanel.ui:250
+msgid "Lines"
+msgstr "เส้นบรรทัด"
+
+#: rnote-ui/data/ui/settingspanel.ui:251
+msgid "Grid"
+msgstr "ตาราง"
+
+#: rnote-ui/data/ui/settingspanel.ui:252
+msgid "Dots"
+msgstr "จุด"
+
+#: rnote-ui/data/ui/settingspanel.ui:260
+msgid "Pattern Color"
+msgstr "สีของลวดลาย"
+
+#: rnote-ui/data/ui/settingspanel.ui:261
+msgid "Set the background pattern color"
+msgstr "ตั้งสีของลวดลายพื้นหลัง"
+
+#: rnote-ui/data/ui/settingspanel.ui:278
+msgid "Pattern Width"
+msgstr "ความกว้างของลวดลาย"
+
+#: rnote-ui/data/ui/settingspanel.ui:279
+msgid "Set the background pattern width"
+msgstr "ตั้งความกว้างของลวดลายพื้นหลัง"
+
+#: rnote-ui/data/ui/settingspanel.ui:292
+msgid "Pattern Height"
+msgstr "ความสูงของลวดลาย"
+
+#: rnote-ui/data/ui/settingspanel.ui:293
+msgid "Set the background pattern height"
+msgstr "ตั้งความสูงของลวดลายพื้นหลัง"
+
+#: rnote-ui/data/ui/settingspanel.ui:309
+msgid "Button Shortcuts"
+msgstr "คีย์ลัดของปุ่มต่าง ๆ"
+
+#: rnote-ui/data/ui/settingspanel.ui:312
+msgid "Stylus primary button action"
+msgstr "ปุ่มหลักของปากกา"
+
+#: rnote-ui/data/ui/settingspanel.ui:313
+msgid "Set the action for the primary stylus button"
+msgstr "ตั้งค่าปุ่มหลักของปากกา"
+
+#: rnote-ui/data/ui/settingspanel.ui:324
+msgid "Stylus secondary button action"
+msgstr "ปุ่มรองของปากกา"
+
+#: rnote-ui/data/ui/settingspanel.ui:325
+msgid "Set the action for the secondary stylus button"
+msgstr "ตั้งค่าปุ่มรองของปากกา"
+
+#: rnote-ui/data/ui/settingspanel.ui:336
+msgid "Mouse secondary button action"
+msgstr "ปุ่มคลิกขวาของเมาส์"
+
+#: rnote-ui/data/ui/settingspanel.ui:337
+msgid "Set the action for the secondary mouse button"
+msgstr "ตั้งค่าปุ่มคลิกขวาของเมาส์"
+
+#: rnote-ui/data/ui/shortcuts.ui:11
+msgctxt "shortcut window"
+msgid "General"
+msgstr "ทั่วไป"
+
+#: rnote-ui/data/ui/shortcuts.ui:14
+msgctxt "shortcut window"
+msgid "Show keyboard shortcuts"
+msgstr "แสดงคีย์ลัด"
+
+#: rnote-ui/data/ui/shortcuts.ui:20
+msgctxt "shortcut window"
+msgid "Close the active window"
+msgstr "ปิดหน้าต่างที่กำลังใช้งานอยู่"
+
+#: rnote-ui/data/ui/shortcuts.ui:26
+msgctxt "shortcut window"
+msgid "Quit the application"
+msgstr "ออกจากแอปพลิเคชัน"
+
+#: rnote-ui/data/ui/shortcuts.ui:32
+msgctxt "shortcut window"
+msgid "Open the canvas menu"
+msgstr "เปิดเมนูของเอกสาร"
+
+#: rnote-ui/data/ui/shortcuts.ui:38
+msgctxt "shortcut window"
+msgid "Open the app menu"
+msgstr "เปิดเมนูของแอปฯ"
+
+#: rnote-ui/data/ui/shortcuts.ui:44
+msgctxt "shortcut window"
+msgid "Toggle fullscreen"
+msgstr "สลับโหมดเต็มหน้าจอ"
+
+#: rnote-ui/data/ui/shortcuts.ui:52
+msgctxt "shortcut window"
+msgid "Navigation"
+msgstr "เนวิเกชั่น"
+
+#: rnote-ui/data/ui/shortcuts.ui:55 rnote-ui/data/ui/shortcuts.ui:61
+msgctxt "shortcut window"
+msgid "Zoom in"
+msgstr "ซูมเข้า"
+
+#: rnote-ui/data/ui/shortcuts.ui:67 rnote-ui/data/ui/shortcuts.ui:73
+msgctxt "shortcut window"
+msgid "Zoom out"
+msgstr "ซูมออก"
+
+#: rnote-ui/data/ui/shortcuts.ui:81
+msgctxt "shortcut window"
+msgid "Document"
+msgstr "เอกสาร"
+
+#: rnote-ui/data/ui/shortcuts.ui:84
+msgctxt "shortcut window"
+msgid "New document"
+msgstr "สร้างเอกสารใหม่"
+
+#: rnote-ui/data/ui/shortcuts.ui:90
+msgctxt "shortcut window"
+msgid "Open document"
+msgstr "เปิดเอกสาร"
+
+#: rnote-ui/data/ui/shortcuts.ui:96
+msgctxt "shortcut window"
+msgid "Save document"
+msgstr "บันทึกเอกสาร"
+
+#: rnote-ui/data/ui/shortcuts.ui:102
+msgctxt "shortcut window"
+msgid "Save document as"
+msgstr "บันทึกเอกสารที่"
+
+#: rnote-ui/data/ui/shortcuts.ui:108
+msgctxt "shortcut window"
+msgid "Clear document"
+msgstr "ล้างเอกสาร"
+
+#: rnote-ui/data/ui/shortcuts.ui:114
+msgctxt "shortcut window"
+msgid "Print document"
+msgstr "พิมพ์เอกสาร"
+
+#: rnote-ui/data/ui/shortcuts.ui:120
+msgctxt "shortcut window"
+msgid "Import file"
+msgstr "นำเข้าไฟล์"
+
+#: rnote-ui/data/ui/shortcuts.ui:126
+msgctxt "shortcut window"
+msgid "Drawing"
+msgstr "การวาด"
+
+#: rnote-ui/data/ui/shortcuts.ui:129
+msgctxt "shortcut window"
+msgid "Copy into clipboard"
+msgstr "คัดลอกไปยังคลิปบอร์ด"
+
+#: rnote-ui/data/ui/shortcuts.ui:135
+msgctxt "shortcut window"
+msgid "Paste clipboard"
+msgstr "วางคลิปบอร์ด"
+
+#: rnote-ui/data/ui/shortcuts.ui:141
+msgctxt "shortcut window"
+msgid "Undo"
+msgstr "เลิกทำ"
+
+#: rnote-ui/data/ui/shortcuts.ui:147
+msgctxt "shortcut window"
+msgid "Redo"
+msgstr "ทำซ้ำ"
+
+#: rnote-ui/data/ui/workspacebrowser.ui:42
+msgid "Move directory up"
+msgstr "กลับไปไดเร็กทอรีก่อนหน้า"
+
+#: rnote-ui/data/ui/workspacebrowser.ui:132
+msgid "Add workspace"
+msgstr "เพิ่มพื้นที่ทำงาน"
+
+#: rnote-ui/data/ui/workspacebrowser.ui:138
+msgid "Remove workspace"
+msgstr "ลบพื้นที่ทำงาน"
+
+#: rnote-ui/data/ui/penssidebar/brushpage.ui:33
+msgid "Brush style"
+msgstr "รูปแบบพู่กัน"
+
+#: rnote-ui/data/ui/penssidebar/brushpage.ui:57
+msgid "Brush styles"
+msgstr "รูปแบบพู่กันต่าง ๆ"
+
+#: rnote-ui/data/ui/penssidebar/brushpage.ui:75
+msgid "Marker"
+msgstr "ปากกาเมจิก"
+
+#: rnote-ui/data/ui/penssidebar/brushpage.ui:76
+msgid "Mark underneath other brush strokes"
+msgstr "มาร์คใต้เส้นของพู่กันแบบอื่น ๆ"
+
+#: rnote-ui/data/ui/penssidebar/brushpage.ui:87
+msgid "Solid"
+msgstr "เส้นทึบ"
+
+#: rnote-ui/data/ui/penssidebar/brushpage.ui:88
+msgid "Draw solid color strokes"
+msgstr "วาดเส้นสีทึบ"
+
+#: rnote-ui/data/ui/penssidebar/brushpage.ui:99
+msgid "Textured"
+msgstr "เส้นเทกเจอร์"
+
+#: rnote-ui/data/ui/penssidebar/brushpage.ui:100
+msgid "Draw textured strokes"
+msgstr "วาดเส้นเทกเจอร์"
+
+#: rnote-ui/data/ui/penssidebar/brushpage.ui:123
+#: rnote-ui/data/ui/penssidebar/brushpage.ui:140
+msgid "Brush configuration"
+msgstr "กำหนดค่าพู่กัน"
+
+#: rnote-ui/data/ui/penssidebar/brushpage.ui:150
+msgid "Solid style"
+msgstr "รูปแบบเส้นทึบ"
+
+#: rnote-ui/data/ui/penssidebar/brushpage.ui:153
+msgid "Pressure curve"
+msgstr "เคิร์ฟวแรงกดของปากกา"
+
+#: rnote-ui/data/ui/penssidebar/brushpage.ui:154
+msgid "Choose a pressure curve"
+msgstr "เลือกเคิร์ฟวแรงกดของปากกา"
+
+#: rnote-ui/data/ui/penssidebar/brushpage.ui:158
+msgid "Constant"
+msgstr "คงที่"
+
+#: rnote-ui/data/ui/penssidebar/brushpage.ui:159
+msgid "Linear"
+msgstr "เชิงเส้น"
+
+#: rnote-ui/data/ui/penssidebar/brushpage.ui:160
+msgid "Square root"
+msgstr "สแควรูท"
+
+#: rnote-ui/data/ui/penssidebar/brushpage.ui:161
+msgid "Cubic root"
+msgstr "คิวบิกรูท"
+
+#: rnote-ui/data/ui/penssidebar/brushpage.ui:162
+msgid "Quadratic Parabola"
+msgstr "พาราโบลากำลังสอง"
+
+#: rnote-ui/data/ui/penssidebar/brushpage.ui:163
+msgid "Cubic Parabola"
+msgstr "คิวบิกพาราโบลา"
+
+#: rnote-ui/data/ui/penssidebar/brushpage.ui:174
+msgid "Textured style"
+msgstr "รูปแบบเทกเจอร์"
+
+#: rnote-ui/data/ui/penssidebar/brushpage.ui:177
+msgid "Density"
+msgstr "ความหนาแน่น"
+
+#: rnote-ui/data/ui/penssidebar/brushpage.ui:178
+msgid "The density is the amount of dots per 10x10 area"
+msgstr "ความหนาแน่น คือ จำนวนจุดต่อพื้นที่ 10x10"
+
+#: rnote-ui/data/ui/penssidebar/brushpage.ui:193
+msgid "Stroke dots radii"
+msgstr "รัศมีของจุดต่าง ๆ บนเส้น"
+
+#: rnote-ui/data/ui/penssidebar/brushpage.ui:194
+msgid "The radii of the individual dots in the textured stroke"
+msgstr "รัศมีของแต่ละจุดที่อยู่ในเส้นเทกเจอร์"
+
+#: rnote-ui/data/ui/penssidebar/brushpage.ui:252
+msgid "Stroke dots position distribution"
+msgstr "การกระจายตำแหน่งของจุดต่าง ๆ บนเส้น"
+
+#: rnote-ui/data/ui/penssidebar/brushpage.ui:253
+msgid "Choose a dots position probability distribution"
+msgstr "เลือกการกระจายตามความน่าจะเป็นในการจัดวางตำแหน่งของจุดต่าง ๆ"
+
+#: rnote-ui/data/ui/penssidebar/brushpage.ui:257
+msgid "Uniform"
+msgstr "แบบเดียวกันทั้งหมด"
+
+#: rnote-ui/data/ui/penssidebar/brushpage.ui:258
+msgid "Normal"
+msgstr "แบบปกติ"
+
+#: rnote-ui/data/ui/penssidebar/brushpage.ui:259
+msgid "Exponential"
+msgstr "แบบก้าวหน้า"
+
+#: rnote-ui/data/ui/penssidebar/brushpage.ui:260
+msgid "Reverse Exponential"
+msgstr "แบบก้าวหน้าย้อนกลับ"
+
+#: rnote-ui/data/ui/penssidebar/eraserpage.ui:34
+msgid "Trash strokes"
+msgstr "ลบทั้งเส้น"
+
+#: rnote-ui/data/ui/penssidebar/eraserpage.ui:51
+msgid "Split strokes"
+msgstr "ลบเป็นส่วน ๆ"
+
+#: rnote-ui/data/ui/penssidebar/selectorpage.ui:34
+msgid "Selecting with a polygon"
+msgstr "การเลือกโดยใช้รูปทรงหลายเหลี่ยม"
+
+#: rnote-ui/data/ui/penssidebar/selectorpage.ui:51
+msgid "Selecting with a rectangle"
+msgstr "การเลือกโดยใช้สี่เหลี่ยม"
+
+#: rnote-ui/data/ui/penssidebar/selectorpage.ui:67
+msgid "Selecting apiece"
+msgstr "การเลือกเป็นชิ้น ๆ"
+
+#: rnote-ui/data/ui/penssidebar/selectorpage.ui:83
+msgid "Select intersecting path"
+msgstr "เลือกโดยใช้เส้นตัด"
+
+#: rnote-ui/data/ui/penssidebar/selectorpage.ui:110
+msgid "Lock aspectratio while resizing the selection"
+msgstr "รักษาอัตราส่วนในการย่อขยายสิ่งที่เลือก"
+
+#: rnote-ui/data/ui/penssidebar/selectorpage.ui:124
+msgid "Select all strokes"
+msgstr "เลือกเส้นทั้งหมด"
+
+#: rnote-ui/data/ui/penssidebar/selectorpage.ui:139
+msgid "Deselect all strokes"
+msgstr "เลิกเลือกเส้นทั้งหมด"
+
+#: rnote-ui/data/ui/penssidebar/selectorpage.ui:154
+msgid "Duplicate selection"
+msgstr "สำเนาสิ่งที่เลือก"
+
+#: rnote-ui/data/ui/penssidebar/selectorpage.ui:169
+msgid "Delete selection"
+msgstr "ลบสิ่งที่เลือก"
+
+#: rnote-ui/data/ui/penssidebar/shaperpage.ui:33
+msgid "Shaper style"
+msgstr "รูปแบบของรูปทรง"
+
+#: rnote-ui/data/ui/penssidebar/shaperpage.ui:57
+msgid "Shaper styles"
+msgstr "รูปแบบต่าง ๆ ของรูปทรง"
+
+#: rnote-ui/data/ui/penssidebar/shaperpage.ui:75
+msgid "Smooth"
+msgstr "เรียบ"
+
+#: rnote-ui/data/ui/penssidebar/shaperpage.ui:86
+msgid "Rough"
+msgstr "หยาบ"
+
+#: rnote-ui/data/ui/penssidebar/shaperpage.ui:109
+#: rnote-ui/data/ui/penssidebar/shaperpage.ui:126
+msgid "Shape configuration"
+msgstr "กำหนดค่ารูปทรง"
+
+#: rnote-ui/data/ui/penssidebar/shaperpage.ui:136
+msgid "Rough style"
+msgstr "รูปแบบของความหยาบ"
+
+#: rnote-ui/data/ui/penssidebar/shaperpage.ui:139
+msgid "Roughness"
+msgstr "ความหยาบ"
+
+#: rnote-ui/data/ui/penssidebar/shaperpage.ui:140
+msgid ""
+"Indicating how rough the drawing is. 0.0 is a smooth line. Defaults to 1.0"
+msgstr "แสดงถึงความหยาบของการวาด 0.0 คือเส้นที่เรียบ ค่าเริ่มต้นคือ 1.0"
+
+#: rnote-ui/data/ui/penssidebar/shaperpage.ui:155
+msgid "Bowing"
+msgstr "ความโค้งงอ"
+
+#: rnote-ui/data/ui/penssidebar/shaperpage.ui:156
+msgid ""
+"How curvy the lines are when drawing a rough shape. 0.0 is a straight line. "
+"Defaults to 1.0"
+msgstr ""
+"ความโค้งงอของเส้นในขณะวาดรูปทรงแบบหยาบ 0.0 คือ เส้นตรง ค่าเริ่มต้นคือ 1.0"
+
+#: rnote-ui/data/ui/penssidebar/shaperpage.ui:171
+msgid "Curve step count"
+msgstr "จำนวนสเต็ปในเส้นโค้ง"
+
+#: rnote-ui/data/ui/penssidebar/shaperpage.ui:172
+msgid "How many steps make up a curve. Defaults to 12"
+msgstr "จำนวนของสเต็ปที่ใช้ในการสร้างเส้นโค้ง ค่าเริ่มต้นคือ 12"
+
+#: rnote-ui/data/ui/penssidebar/shaperpage.ui:187
+msgid "Multistroke"
+msgstr "เส้นหลายเส้น"
+
+#: rnote-ui/data/ui/penssidebar/shaperpage.ui:188
+msgid "Multiple stroke generation for a sketched look. Defaults to true"
+msgstr "การสร้างเส้นหลาย ๆ เส้น เพื่อให้ดูเหมือนการร่างเส้น ค่าเริ่มต้นคือเปิด"
+
+#: rnote-ui/data/ui/penssidebar/shaperpage.ui:230
+#: rnote-ui/data/ui/penssidebar/shaperpage.ui:254
+msgid "Shape builders"
+msgstr "ตัวสร้างรูปทรง"
+
+#: rnote-ui/data/ui/penssidebar/shaperpage.ui:272
+msgid "Line"
+msgstr "เส้นตรง"
+
+#: rnote-ui/data/ui/penssidebar/shaperpage.ui:283
+msgid "Rectangle"
+msgstr "สี่เหลี่ยม"
+
+#: rnote-ui/data/ui/penssidebar/shaperpage.ui:294
+msgid "Ellipse"
+msgstr "วงรี"
+
+#: rnote-ui/data/ui/penssidebar/shaperpage.ui:305
+msgid "Ellipse with foci"
+msgstr "วงรีด้วยจุดโฟกัส"
+
+#: rnote-ui/data/ui/penssidebar/shaperpage.ui:316
+msgid "Quadratic bezier curve"
+msgstr "เส้นโค้งเบซิเยร์สองจังหวะ"
+
+#: rnote-ui/data/ui/penssidebar/shaperpage.ui:327
+msgid "Cubic bezier curve"
+msgstr "เส้นโค้งเบซิเยร์สามจังหวะ"
+
+#: rnote-ui/data/ui/penssidebar/shaperpage.ui:350
+#: rnote-ui/data/ui/penssidebar/shaperpage.ui:367
+msgid "Constraints"
+msgstr "เงื่อนไขบังคับ"
+
+#: rnote-ui/data/ui/penssidebar/shaperpage.ui:384
+msgid "Enabled"
+msgstr "เปิดใช้งาน"
+
+#: rnote-ui/data/ui/penssidebar/shaperpage.ui:385
+msgid ""
+"Hold Ctrl to temporarily enable/disable constraints when this switch is off/"
+"on"
+msgstr ""
+"กด Ctrl ค้างไว้ เพื่อเปิด/ปิดการใช้งานเงื่อนไขบังคับชั่วคราว "
+"เมื่อสวิตช์นี้ปิด/เปิด"
+
+#: rnote-ui/data/ui/penssidebar/shaperpage.ui:395
+msgid "1:1"
+msgstr "1:1"
+
+#: rnote-ui/data/ui/penssidebar/shaperpage.ui:405
+msgid "3:2"
+msgstr "3:2"
+
+#: rnote-ui/data/ui/penssidebar/shaperpage.ui:415
+msgid "Golden ratio (1:1.618)"
+msgstr "อัตราส่วนทองคำ (1:1.618)"
+
+#: rnote-ui/data/ui/penssidebar/toolspage.ui:32
+msgid "Insert vertical space"
+msgstr "ใส่ที่ว่างคั่นแนวตั้ง"
+
+#: rnote-ui/data/ui/penssidebar/toolspage.ui:48
+msgid "Drag stroke elements based on proximity"
+msgstr "ลากตัวเส้นต่าง ๆ ตามระยะห่าง"
+
+#: rnote-ui/data/ui/penssidebar/toolspage.ui:65
+msgid "Offset the camera by dragging"
+msgstr "แพนหน้ากระดาษโดยการลาก"
+
+#: rnote-ui/data/ui/penssidebar/typewriterpage.ui:28
+msgid ""
+"Font chooser\n"
+"(double-click, click on select\n"
+"or press Enter to select a new font)"
+msgstr ""
+"ตัวเลือกฟอนต์\n"
+"(ดับเบิ้ลคลิก, คลิกเพื่อเลือก\n"
+"หรือกด Enter เพื่อเลือกฟอนต์ใหม่)"
+
+#: rnote-ui/data/ui/penssidebar/typewriterpage.ui:113
+msgid "Pick and insert an emoji"
+msgstr "เลือกและใส่อีโมจิ"
+
+#: rnote-ui/data/ui/penssidebar/typewriterpage.ui:142
+msgid "Reset text attributes"
+msgstr "รีเซ็ตคุณลักษณะของตัวอักษร"
+
+#: rnote-ui/data/ui/penssidebar/typewriterpage.ui:148
+msgid "Bold"
+msgstr "ตัวหนา"
+
+#: rnote-ui/data/ui/penssidebar/typewriterpage.ui:154
+msgid "Italic"
+msgstr "ตัวเอียง"
+
+#: rnote-ui/data/ui/penssidebar/typewriterpage.ui:160
+msgid "Underline"
+msgstr "ขีดเส้นใต้"
+
+#: rnote-ui/data/ui/penssidebar/typewriterpage.ui:166
+msgid "Strikethrough"
+msgstr "ขีดฆ่า"
+
+#: rnote-ui/data/ui/penssidebar/typewriterpage.ui:195
+msgid "Align left"
+msgstr "ชิดซ้าย"
+
+#: rnote-ui/data/ui/penssidebar/typewriterpage.ui:202
+msgid "Align center"
+msgstr "กึ่งกลาง"
+
+#: rnote-ui/data/ui/penssidebar/typewriterpage.ui:209
+msgid "Align right"
+msgstr "ชิดขวา"
+
+#: rnote-ui/data/ui/penssidebar/typewriterpage.ui:216
+msgid "Fill"
+msgstr "เต็มบรรทัด"
+
+#. TRANSLATORS: 'Name <email@domain.com>' or 'Name https://website.example'
+#: rnote-ui/src/dialogs.rs:33
+msgid "translator-credits"
+msgstr "ผู้แปล: 'Archer Allstars https://dev.to/archerallstars'"
+
+#: rnote-ui/src/dialogs.rs:171
+msgid "Opening file failed."
+msgstr "การเปิดไฟล์ล้มเหลว"
+
+#: rnote-ui/src/dialogs.rs:242
+msgid "- no file name -"
+msgstr "- ไม่มีชื่อไฟล์ -"
+
+#: rnote-ui/src/dialogs.rs:247
+msgid "- no title -"
+msgstr "- ไม่มีชื่อเรื่อง -"
+
+#: rnote-ui/src/dialogs.rs:250
+msgid "- no author -"
+msgstr "- ไม่มีผู้เขียน -"
+
+#: rnote-ui/src/dialogs.rs:254
+msgid "- no date -"
+msgstr "- ไม่มีวันที่ -"
+
+#: rnote-ui/src/dialogs.rs:261
+msgid "File name:"
+msgstr "ชื่อไฟล์:"
+
+#: rnote-ui/src/dialogs.rs:265
+msgid "Title:"
+msgstr "ชื่อเรื่อง:"
+
+#: rnote-ui/src/dialogs.rs:269
+msgid "Author:"
+msgstr "ผู้เขียน:"
+
+#: rnote-ui/src/dialogs.rs:273
+msgid "Modification date:"
+msgstr "วันที่แก้ไข:"
+
+#: rnote-ui/src/dialogs.rs:277
+msgid "Pages:"
+msgstr "จำนวนหน้า:"
+
+#: rnote-ui/src/dialogs.rs:320 rnote-ui/src/appwindow/mod.rs:1487
+msgid "Opening PDF file failed."
+msgstr "การเปิดไฟล์ PDF ล้มเหลว"
+
+#: rnote-ui/src/dialogs.rs:481
+msgid ".rnote / .xopp File"
+msgstr "ไฟล์ .rnote / .xopp"
+
+#: rnote-ui/src/dialogs.rs:484
+msgid "Open file"
+msgstr "เปิดไฟล์"
+
+#: rnote-ui/src/dialogs.rs:521
+msgid ".rnote file"
+msgstr "ไฟล์ .rnote"
+
+#: rnote-ui/src/dialogs.rs:524
+msgid "Save document as"
+msgstr "บันทึกเอกสารที่"
+
+#: rnote-ui/src/dialogs.rs:551 rnote-ui/src/appwindow/mod.rs:383
+#: rnote-ui/src/appwindow/appwindowactions.rs:662
+msgid "Saving document failed."
+msgstr "การบันทึกเอกสารล้มเหลว"
+
+#: rnote-ui/src/dialogs.rs:553
+msgid "Saved document successfully."
+msgstr "บันทึกเอกสารสำเร็จแล้ว"
+
+#: rnote-ui/src/dialogs.rs:581
+msgid "PNG / SVG / JPG / PDF file"
+msgstr "ไฟล์ PNG / SVG / JPG / PDF"
+
+#: rnote-ui/src/dialogs.rs:618 rnote-ui/src/dialogs.rs:722
+msgid "SVG file"
+msgstr "ไฟล์ SVG"
+
+#: rnote-ui/src/dialogs.rs:621 rnote-ui/src/dialogs.rs:673
+msgid "Export Selection"
+msgstr "ส่งออกสิ่งที่เลือก"
+
+#: rnote-ui/src/dialogs.rs:624 rnote-ui/src/dialogs.rs:676
+#: rnote-ui/src/dialogs.rs:728 rnote-ui/src/dialogs.rs:779
+#: rnote-ui/src/dialogs.rs:830 rnote-ui/src/dialogs.rs:880
+#: rnote-ui/src/dialogs.rs:934
+msgid "Export"
+msgstr "ส่งออก"
+
+#: rnote-ui/src/dialogs.rs:648
+msgid "Export selection as SVG failed."
+msgstr "ส่งออกสิ่งที่เลือกเป็นไฟล์ SVG ล้มเหลว"
+
+#: rnote-ui/src/dialogs.rs:650
+msgid "Exported selection as SVG successfully."
+msgstr "ส่งออกสิ่งที่เลือกเป็นไฟล์ SVG สำเร็จแล้ว"
+
+#: rnote-ui/src/dialogs.rs:670
+msgid "PNG file"
+msgstr "ไฟล์ PNG"
+
+#: rnote-ui/src/dialogs.rs:700
+msgid "Export selection as PNG failed."
+msgstr "ส่งออกสิ่งที่เลือกเป็นไฟล์ PNG ล้มเหลว"
+
+#: rnote-ui/src/dialogs.rs:702
+msgid "Exported selection as PNG successfully."
+msgstr "ส่งออกสิ่งที่เลือกเป็นไฟล์ PNG สำเร็จแล้ว"
+
+#: rnote-ui/src/dialogs.rs:725 rnote-ui/src/dialogs.rs:776
+#: rnote-ui/src/dialogs.rs:827
+msgid "Export document"
+msgstr "ส่งออกเอกสาร"
+
+#: rnote-ui/src/dialogs.rs:749
+msgid "Export document as SVG failed."
+msgstr "ส่งออกเอกสารเป็นไฟล์ SVG ล้มเหลว"
+
+#: rnote-ui/src/dialogs.rs:751
+msgid "Exported document as SVG successfully."
+msgstr "ส่งออกเอกสารเป็นไฟล์ SVG สำเร็จแล้ว"
+
+#: rnote-ui/src/dialogs.rs:773
+msgid "PDF file"
+msgstr "ไฟล์ PDF"
+
+#: rnote-ui/src/dialogs.rs:800
+msgid "Export document as PDF failed."
+msgstr "ส่งออกเอกสารเป็นไฟล์ PDF ล้มเหลว"
+
+#: rnote-ui/src/dialogs.rs:802
+msgid "Exported document as PDF successfully."
+msgstr "ส่งออกเอกสารเป็นไฟล์ PDF สำเร็จแล้ว"
+
+#: rnote-ui/src/dialogs.rs:824
+msgid ".xopp file"
+msgstr "ไฟล์ .xopp"
+
+#: rnote-ui/src/dialogs.rs:851
+msgid "Exporting document as .xopp failed."
+msgstr "การส่งออกเอกสารเป็นไฟล์ .xopp ล้มเหลว"
+
+#: rnote-ui/src/dialogs.rs:853
+msgid "Exported document as .xopp successfully."
+msgstr "ส่งออกเอกสารเป็นไฟล์ .xopp สำเร็จแล้ว"
+
+#: rnote-ui/src/dialogs.rs:874 rnote-ui/src/dialogs.rs:928
+msgid "JSON file"
+msgstr "ไฟล์ JSON"
+
+#: rnote-ui/src/dialogs.rs:905
+msgid "Export engine state failed."
+msgstr "ส่งออกสภาพของเอนจินล้มเหลว"
+
+#: rnote-ui/src/dialogs.rs:907
+msgid "Exported engine state successfully."
+msgstr "ส่งออกสภาพของเอนจินสำเร็จแล้ว"
+
+#: rnote-ui/src/dialogs.rs:959
+msgid "Export engine config failed."
+msgstr "ส่งออกการตั้งค่าเอนจินล้มเหลว"
+
+#: rnote-ui/src/dialogs.rs:961
+msgid "Exported engine config successfully."
+msgstr "ส่งออกการตั้งค่าเอนจินสำเร็จแล้ว"
+
+#: rnote-ui/src/appwindow/mod.rs:1411
+msgid "Opening .rnote file failed."
+msgstr "การเปิดไฟล์ .rnote ล้มเหลว"
+
+#: rnote-ui/src/appwindow/mod.rs:1430
+msgid "Opening .xopp file failed."
+msgstr "การเปิดไฟล์ .xopp ล้มเหลว"
+
+#: rnote-ui/src/appwindow/mod.rs:1449
+msgid "Opening vector image file failed."
+msgstr "การเปิดไฟล์ภาพเวกเตอร์ล้มเหลว"
+
+#: rnote-ui/src/appwindow/mod.rs:1468
+msgid "Opening bitmap image file failed."
+msgstr "การเปิดไฟล์ภาพบิตแมพล้มเหลว"
+
+#: rnote-ui/src/appwindow/mod.rs:1504
+msgid "Error: Tried opening folder as file"
+msgstr "ข้อผิดพลาด: คุณพยายามเปิดโฟลเดอร์เป็นไฟล์"
+
+#: rnote-ui/src/appwindow/mod.rs:1513
+msgid "Failed to open file, is a unsupported file type."
+msgstr "การเปิดไฟล์ล้มเหลว, ไม่รองรับประเภทไฟล์ที่เปิด"
+
+#: rnote-ui/src/appwindow/appwindowactions.rs:776
+msgid "Printed document successfully"
+msgstr "พิมพ์เอกสารสำเร็จแล้ว"
+
+#: rnote-ui/src/appwindow/appwindowactions.rs:785
+msgid "Printing document failed"
+msgstr "การพิมพ์เอกสารล้มเหลว"
