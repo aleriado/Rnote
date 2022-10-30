@@ -1,0 +1,1440 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the rnote package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: rnote\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2022-10-30 12:25+0100\n"
+"PO-Revision-Date: 2022-10-27 13:52+0000\n"
+"Last-Translator: AND <andrejdam@protonmail.com>\n"
+"Language-Team: Macedonian <https://hosted.weblate.org/projects/rnote/repo/mk/"
+">\n"
+"Language: mk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n==1 || n%10==1 ? 0 : 1;\n"
+"X-Generator: Weblate 4.14.2-dev\n"
+
+#: rnote-ui/data/app.desktop.in.in:5 rnote-ui/data/app.metainfo.xml.in.in:9
+#: rnote-ui/src/dialogs.rs:24
+msgid "Sketch and take handwritten notes"
+msgstr "Скицирајте и пишувајте ракописни белешки"
+
+#. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
+#: rnote-ui/data/app.desktop.in.in:15
+msgid "Gnome;GTK;Office;Graphics;Notes;"
+msgstr "Gnome;GTK;Канцеларија;Графика;Белешки;"
+
+#: rnote-ui/data/app.desktop.in.in:20
+msgid "New Window"
+msgstr "Нов прозорец"
+
+#: rnote-ui/data/app.metainfo.xml.in.in:21
+msgid ""
+"Rnote is a vector-based drawing app for sketching, handwritten notes and to "
+"annotate documents and pictures."
+msgstr ""
+"Rnote е векторска апликација за скицирање, правење ракописни белешки, и за "
+"бележење врз документи и слики."
+
+#: rnote-ui/data/app.metainfo.xml.in.in:24
+msgid ""
+"Disclaimer: The file format is still unstable. It might change and break "
+"compatibility between versions."
+msgstr ""
+"ВНИМАНИЕ: Датотечниот формат сѐ уште е нестабилен. Можно е во иднина да биде "
+"изменет и да не се поклопува меѓу верзии."
+
+#: rnote-ui/data/app.metainfo.xml.in.in:32
+msgid "Main window in light colors"
+msgstr "Главен прозорец во светли бои"
+
+#: rnote-ui/data/app.metainfo.xml.in.in:36
+msgid "Main window in dark colors"
+msgstr "Главен прозорец во темни бои"
+
+#: rnote-ui/data/app.metainfo.xml.in.in:40
+msgid "A PDF annotation"
+msgstr "PDF бележење"
+
+#: rnote-ui/data/app.metainfo.xml.in.in:44
+msgid "A selection"
+msgstr "Избор"
+
+#: rnote-ui/data/ui/appmenu.ui:24
+msgid "Color scheme"
+msgstr "Шема на бои"
+
+#: rnote-ui/data/ui/appmenu.ui:26
+msgid "Use system colors"
+msgstr "Користи системски бои"
+
+#: rnote-ui/data/ui/appmenu.ui:31
+msgid "Use light colors"
+msgstr "Користи светли бои"
+
+#: rnote-ui/data/ui/appmenu.ui:36
+msgid "Use dark colors"
+msgstr "Користи темни бои"
+
+#: rnote-ui/data/ui/appmenu.ui:42
+msgid "Developer mode"
+msgstr "Развоен модус"
+
+#: rnote-ui/data/ui/appmenu.ui:47
+msgid "Developer menu"
+msgstr "Развојно мени"
+
+#: rnote-ui/data/ui/appmenu.ui:52
+msgid "Visual debugging"
+msgstr "Визуелно одстранување на проблеми"
+
+#: rnote-ui/data/ui/appmenu.ui:56 rnote-ui/src/dialogs.rs:1043
+msgid "Export engine state"
+msgstr "Извади ја внатрешната состојба на програмот"
+
+#: rnote-ui/data/ui/appmenu.ui:60 rnote-ui/src/dialogs.rs:1105
+msgid "Export engine config"
+msgstr "Извади ги внатрешните нагодувања на програмот"
+
+#: rnote-ui/data/ui/appmenu.ui:68
+msgid "Keyboard shortcuts"
+msgstr "Тастатурни кратенки"
+
+#: rnote-ui/data/ui/appmenu.ui:72
+msgid "Donate 💝"
+msgstr "Донирај 💝"
+
+#: rnote-ui/data/ui/appmenu.ui:76
+msgid "About Rnote"
+msgstr "За Rnote"
+
+#: rnote-ui/data/ui/appmenu.ui:107
+msgid "Sidebar on the left side"
+msgstr "Странична лента на лева страна"
+
+#: rnote-ui/data/ui/appmenu.ui:116
+msgid "Sidebar on the right side"
+msgstr "Странична лента на десна страна"
+
+#: rnote-ui/data/ui/appmenu.ui:126
+msgid "Toggle fullscreen"
+msgstr "Влези на цел екран"
+
+#: rnote-ui/data/ui/appwindow.ui:67 rnote-ui/data/ui/mainheader.ui:77
+#: rnote-ui/data/ui/penssidebar/penssidebar.ui:18
+msgid "Brush"
+msgstr "Четка"
+
+#: rnote-ui/data/ui/appwindow.ui:74 rnote-ui/data/ui/mainheader.ui:84
+#: rnote-ui/data/ui/penssidebar/penssidebar.ui:34
+msgid "Shaper"
+msgstr "Оформувач"
+
+#: rnote-ui/data/ui/appwindow.ui:82 rnote-ui/data/ui/mainheader.ui:92
+#: rnote-ui/data/ui/penssidebar/penssidebar.ui:50
+msgid "Typewriter"
+msgstr "Печатно"
+
+#: rnote-ui/data/ui/appwindow.ui:90 rnote-ui/data/ui/mainheader.ui:100
+#: rnote-ui/data/ui/penssidebar/penssidebar.ui:66
+msgid "Eraser"
+msgstr "Бришач"
+
+#: rnote-ui/data/ui/appwindow.ui:98 rnote-ui/data/ui/mainheader.ui:108
+#: rnote-ui/data/ui/penssidebar/penssidebar.ui:82
+msgid "Selector"
+msgstr "Одбирач"
+
+#: rnote-ui/data/ui/appwindow.ui:106 rnote-ui/data/ui/mainheader.ui:116
+#: rnote-ui/data/ui/penssidebar/penssidebar.ui:98
+msgid "Tools"
+msgstr "Алатки"
+
+#: rnote-ui/data/ui/appwindow.ui:163
+msgid "Add page"
+msgstr "Додај страница"
+
+#: rnote-ui/data/ui/appwindow.ui:175
+msgid "Resize document to fit the strokes"
+msgstr "Предимензионирај го документот за да се поклопи со цртањата"
+
+#: rnote-ui/data/ui/appwindow.ui:191
+msgid "Return to the origin page"
+msgstr "Врати се на почетната страница"
+
+#: rnote-ui/data/ui/appwindow.ui:203 rnote-ui/data/ui/canvasmenu.ui:150
+msgid "Zoom in"
+msgstr "Доближи"
+
+#: rnote-ui/data/ui/appwindow.ui:215 rnote-ui/data/ui/canvasmenu.ui:134
+msgid "Zoom out"
+msgstr "Оддалечи"
+
+#: rnote-ui/data/ui/appwindow.ui:228
+msgid "Undo"
+msgstr "Поврати"
+
+#: rnote-ui/data/ui/appwindow.ui:241
+msgid "Redo"
+msgstr "Повтори"
+
+#: rnote-ui/data/ui/appwindow.ui:420
+msgid "Close the folded flap"
+msgstr "Затвори ја свитканата клапа"
+
+#: rnote-ui/data/ui/appwindow.ui:437
+msgid "Workspace"
+msgstr "Работна површина"
+
+#: rnote-ui/data/ui/appwindow.ui:448
+msgid "Settings"
+msgstr "Поставки"
+
+#: rnote-ui/data/ui/canvasmenu.ui:24
+msgid "Draw with touch input"
+msgstr "Цртај со допир"
+
+#: rnote-ui/data/ui/canvasmenu.ui:29
+msgid "Document layout"
+msgstr "Распоред на документ"
+
+#: rnote-ui/data/ui/canvasmenu.ui:32
+msgid "Fixed size"
+msgstr "Фиксна величина"
+
+#: rnote-ui/data/ui/canvasmenu.ui:37
+msgid "Continuous vertical"
+msgstr "Продолжена вертикала"
+
+#: rnote-ui/data/ui/canvasmenu.ui:42
+msgid "Infinite"
+msgstr "Бесконечно"
+
+#: rnote-ui/data/ui/canvasmenu.ui:49
+msgid "Show format borders"
+msgstr "Покажи ги границите на формата"
+
+#: rnote-ui/data/ui/canvasmenu.ui:54
+msgid "Pen sounds"
+msgstr "Звуци на пенкалото"
+
+#: rnote-ui/data/ui/canvasmenu.ui:59 rnote-ui/data/ui/dialogs.ui:6
+msgid "Clear document"
+msgstr "Избриши го документот"
+
+#: rnote-ui/data/ui/canvasmenu.ui:65
+msgid "New"
+msgstr "Нов"
+
+#: rnote-ui/data/ui/canvasmenu.ui:69 rnote-ui/data/ui/filerow.ui:58
+#: rnote-ui/src/dialogs.rs:560
+msgid "Open"
+msgstr "Отвори"
+
+#: rnote-ui/data/ui/canvasmenu.ui:73 rnote-ui/data/ui/dialogs.ui:24
+#: rnote-ui/data/ui/dialogs.ui:36 rnote-ui/data/ui/dialogs.ui:48
+msgid "Save"
+msgstr "Зачувај"
+
+#: rnote-ui/data/ui/canvasmenu.ui:77 rnote-ui/src/dialogs.rs:617
+msgid "Save as"
+msgstr "Зачувај како"
+
+#: rnote-ui/data/ui/canvasmenu.ui:81
+msgid "Print"
+msgstr "Печати"
+
+#: rnote-ui/data/ui/canvasmenu.ui:85 rnote-ui/src/dialogs.rs:692
+msgid "Import file"
+msgstr "Внеси датотека"
+
+#: rnote-ui/data/ui/canvasmenu.ui:89
+msgid "Export…"
+msgstr "Извади…"
+
+#: rnote-ui/data/ui/canvasmenu.ui:91
+msgid "Export selection as SVG"
+msgstr "Извади го одбраното како SVG"
+
+#: rnote-ui/data/ui/canvasmenu.ui:95
+msgid "Export selection as PNG"
+msgstr "Извади го одбраното како PNG"
+
+#: rnote-ui/data/ui/canvasmenu.ui:99
+msgid "Export document as SVG"
+msgstr "Извади го документот во SVG"
+
+#: rnote-ui/data/ui/canvasmenu.ui:103
+msgid "Export document as PDF"
+msgstr "Извади го документот во PDF"
+
+#: rnote-ui/data/ui/canvasmenu.ui:107
+msgid "Export document as Xournal++ .xopp"
+msgstr "Извади го документот во Xournal++ .xopp"
+
+#: rnote-ui/data/ui/canvasmenu.ui:143
+msgid "Reset the zoom"
+msgstr "Далечина на 100%"
+
+#: rnote-ui/data/ui/canvasmenu.ui:162
+msgid "Zoom to fit page width"
+msgstr "Поклопи далечина со ширина на страница"
+
+#: rnote-ui/data/ui/colorpicker.ui:61
+#: rnote-ui/data/ui/penssidebar/typewriterpage.ui:66
+#: rnote-ui/src/dialogs.rs:446
+msgid "Select"
+msgstr "Одбери"
+
+#: rnote-ui/data/ui/dialogs.ui:7
+msgid "This clears the entire document. Please confirm."
+msgstr "Оваа акција го брише целиот документ. Ве молиме потврдете."
+
+#: rnote-ui/data/ui/dialogs.ui:11 rnote-ui/data/ui/dialogs.ui:22
+#: rnote-ui/data/ui/dialogs.ui:34 rnote-ui/data/ui/dialogs.ui:46
+#: rnote-ui/data/ui/dialogs.ui:58 rnote-ui/data/ui/dialogs.ui:237
+#: rnote-ui/data/ui/penssidebar/typewriterpage.ui:54
+#: rnote-ui/src/dialogs.rs:447 rnote-ui/src/dialogs.rs:561
+#: rnote-ui/src/dialogs.rs:618 rnote-ui/src/dialogs.rs:696
+#: rnote-ui/src/dialogs.rs:741 rnote-ui/src/dialogs.rs:803
+#: rnote-ui/src/dialogs.rs:865 rnote-ui/src/dialogs.rs:926
+#: rnote-ui/src/dialogs.rs:987 rnote-ui/src/dialogs.rs:1047
+#: rnote-ui/src/dialogs.rs:1109
+#: rnote-ui/src/workspacebrowser/widget_helper/entry_dialog.rs:55
+msgid "Cancel"
+msgstr "Одкажи"
+
+#: rnote-ui/data/ui/dialogs.ui:12
+msgid "Clear"
+msgstr "Избриши"
+
+#: rnote-ui/data/ui/dialogs.ui:17 rnote-ui/src/appwindow/mod.rs:892
+msgid "New Document"
+msgstr "Нов документ"
+
+#: rnote-ui/data/ui/dialogs.ui:18
+msgid ""
+"Creating a new document will discard any unsaved changes. Do you want to "
+"save the current document?"
+msgstr ""
+"Создавањето на нов документ ќе ги одфрли сите незачувани промени. Дали "
+"сакате да го зачувате сегашниот документ?"
+
+#: rnote-ui/data/ui/dialogs.ui:23 rnote-ui/data/ui/dialogs.ui:35
+#: rnote-ui/data/ui/dialogs.ui:47
+msgid "Discard"
+msgstr "Одфрли"
+
+#: rnote-ui/data/ui/dialogs.ui:29
+msgid "Quit Application"
+msgstr "Изгаси ја апликацијата"
+
+#: rnote-ui/data/ui/dialogs.ui:30
+msgid ""
+"Any unsaved changes will be lost. Do you want to save the current document?"
+msgstr ""
+"Ќе се изгубат сите незачувани промени. Дали сакате да го зачувате сегашниот "
+"документ?"
+
+#: rnote-ui/data/ui/dialogs.ui:41
+msgid "Open File"
+msgstr "Отвори датотека"
+
+#: rnote-ui/data/ui/dialogs.ui:42
+msgid ""
+"Opening this file overwrites any unsaved changes. Do you want to save the "
+"current document?"
+msgstr ""
+"Отворањето на оваа датотека ќе ги одфрли сите незачувани промени. Дали "
+"сакате да го зачувате сегашниот документ?"
+
+#: rnote-ui/data/ui/dialogs.ui:55
+msgid "Import PDF"
+msgstr "Внеси PDF"
+
+#: rnote-ui/data/ui/dialogs.ui:63 rnote-ui/src/dialogs.rs:695
+msgid "Import"
+msgstr "Внеси"
+
+#: rnote-ui/data/ui/dialogs.ui:127
+msgid "PDF import preferences"
+msgstr "Нагодувања при внес на PDF"
+
+#: rnote-ui/data/ui/dialogs.ui:131
+msgid "Start page"
+msgstr ""
+
+#: rnote-ui/data/ui/dialogs.ui:146
+#, fuzzy
+#| msgid "Add page"
+msgid "End page"
+msgstr "Додај страница"
+
+#: rnote-ui/data/ui/dialogs.ui:161
+msgid "Pages type"
+msgstr "Вид на страници"
+
+#: rnote-ui/data/ui/dialogs.ui:162
+msgid "Set whether PDFs should be imported as vector or bitmap images"
+msgstr "Одреди дали PDF треба да се внесува како вектор или слика"
+
+#: rnote-ui/data/ui/dialogs.ui:174
+msgid "Vector"
+msgstr "Вектор"
+
+#: rnote-ui/data/ui/dialogs.ui:181
+msgid "Bitmap"
+msgstr "Слика"
+
+#: rnote-ui/data/ui/dialogs.ui:190
+msgid "Page width (%)"
+msgstr "Ширина на страница (%)"
+
+#: rnote-ui/data/ui/dialogs.ui:191
+msgid "Set the width of imported PDF's in percentage to the format width"
+msgstr "Одбери ја ширината на внесениот PDF во проценти од ширината на формата"
+
+#: rnote-ui/data/ui/dialogs.ui:211
+msgid "Page spacing"
+msgstr "Проред"
+
+#: rnote-ui/data/ui/dialogs.ui:212
+msgid "How PDF pages are spaced"
+msgstr "Како се проредуваат страниците на PDF"
+
+#: rnote-ui/data/ui/dialogs.ui:216
+msgid "Continuous"
+msgstr "Во продолжение"
+
+#: rnote-ui/data/ui/dialogs.ui:217
+msgid "One per document page"
+msgstr "Еден документ по страница"
+
+#: rnote-ui/data/ui/dialogs.ui:234 rnote-ui/data/ui/workspacebrowser.ui:180
+msgid "Edit workspace"
+msgstr "Уреди ја работната површина"
+
+#: rnote-ui/data/ui/dialogs.ui:242 rnote-ui/data/ui/settingspanel.ui:277
+#: rnote-ui/src/workspacebrowser/widget_helper/entry_dialog.rs:62
+msgid "Apply"
+msgstr "Примени"
+
+#: rnote-ui/data/ui/dialogs.ui:284
+msgid "Workspace Name"
+msgstr "Име на работната површина"
+
+#: rnote-ui/data/ui/dialogs.ui:290
+msgid "Icon"
+msgstr "Икона"
+
+#: rnote-ui/data/ui/dialogs.ui:291
+msgid "Change the workspace icon"
+msgstr "Промени ја иконата на раб. површина"
+
+#: rnote-ui/data/ui/dialogs.ui:310 rnote-ui/data/ui/settingspanel.ui:293
+msgid "Color"
+msgstr "Боја"
+
+#: rnote-ui/data/ui/dialogs.ui:311
+msgid "Change the workspace color"
+msgstr "Смени ја бојата на раб. површина"
+
+#: rnote-ui/data/ui/dialogs.ui:324
+msgid "Directory"
+msgstr "Папка"
+
+#: rnote-ui/data/ui/dialogs.ui:325
+msgid "Change the workspace directory"
+msgstr "Промени ја папката на раб. површина"
+
+#: rnote-ui/data/ui/dialogs.ui:334 rnote-ui/src/dialogs.rs:507
+msgid "- no directory selected -"
+msgstr "- не е одбрана ниту една папка -"
+
+#: rnote-ui/data/ui/dialogs.ui:348 rnote-ui/src/dialogs.rs:443
+msgid "Change workspace directory"
+msgstr "Промени ја папката на раб. површина"
+
+#: rnote-ui/data/ui/filerow.ui:62
+#: rnote-ui/src/workspacebrowser/filerow/action/rename.rs:56
+msgid "Rename"
+msgstr "Преименувај"
+
+#: rnote-ui/data/ui/filerow.ui:66
+msgid "Move into trash"
+msgstr "Премести во канта"
+
+#: rnote-ui/data/ui/filerow.ui:70
+msgid "Duplicate"
+msgstr "Удвои"
+
+#: rnote-ui/data/ui/mainheader.ui:18
+msgid "New document"
+msgstr "Нов документ"
+
+#: rnote-ui/data/ui/mainheader.ui:19 rnote-ui/src/appwindow/mod.rs:894
+msgid "Draft"
+msgstr "Урнек"
+
+#: rnote-ui/data/ui/mainheader.ui:37
+msgid "Save document"
+msgstr "Зачувај документ"
+
+#: rnote-ui/data/ui/penshortcutrow.ui:8
+msgid "perm."
+msgstr "пост."
+
+#: rnote-ui/data/ui/settingspanel.ui:41
+msgid "General"
+msgstr "Општо"
+
+#: rnote-ui/data/ui/settingspanel.ui:44
+msgid "Autosave"
+msgstr "Авто-зачувување"
+
+#: rnote-ui/data/ui/settingspanel.ui:45
+msgid "Enable or disable autosave"
+msgstr "Овозможи или поништи авто-зачувување"
+
+#: rnote-ui/data/ui/settingspanel.ui:55
+msgid "Autosave interval (secs)"
+msgstr "Интервал на авто-зачувување (секунди)"
+
+#: rnote-ui/data/ui/settingspanel.ui:56
+msgid "Set the autosave interval in seconds"
+msgstr "Одбери го интервалот на авто-зачувување во секунди"
+
+#: rnote-ui/data/ui/settingspanel.ui:76
+msgid "Format border color"
+msgstr "Боја на границите на формата"
+
+#: rnote-ui/data/ui/settingspanel.ui:77
+msgid "Set the format border color"
+msgstr "Одбери ја бојата на границите на формата"
+
+#: rnote-ui/data/ui/settingspanel.ui:94
+msgid "Permanently hidden scrollbars"
+msgstr "Секогаш скриени странични водилки"
+
+#: rnote-ui/data/ui/settingspanel.ui:95
+msgid "Set whether the scrollbars on the canvas are hidden permanently"
+msgstr ""
+"Одбери дали страничните водилки на платното треба секогаш да се скриени"
+
+#: rnote-ui/data/ui/settingspanel.ui:105
+msgid "Regular cursor"
+msgstr "Нормален покажувач"
+
+#: rnote-ui/data/ui/settingspanel.ui:106
+msgid "Set the regular cursor"
+msgstr "Одбери го нормалниот покажувач"
+
+#: rnote-ui/data/ui/settingspanel.ui:133
+msgid "Drawing cursor"
+msgstr "Покажувач за цртање"
+
+#: rnote-ui/data/ui/settingspanel.ui:134
+msgid "Set the drawing cursor"
+msgstr "Одбери го покажувачот за цртање"
+
+#: rnote-ui/data/ui/settingspanel.ui:164
+msgid "Page format"
+msgstr "Форма на страница"
+
+#: rnote-ui/data/ui/settingspanel.ui:167
+msgid "Format"
+msgstr "Форма"
+
+#: rnote-ui/data/ui/settingspanel.ui:168
+msgid "Choose a format"
+msgstr "Одбери форма"
+
+#: rnote-ui/data/ui/settingspanel.ui:172
+msgid "A6"
+msgstr "А6"
+
+#: rnote-ui/data/ui/settingspanel.ui:173
+msgid "A5"
+msgstr "А5"
+
+#: rnote-ui/data/ui/settingspanel.ui:174
+msgid "A4"
+msgstr "А4"
+
+#: rnote-ui/data/ui/settingspanel.ui:175
+msgid "A3"
+msgstr "А3"
+
+#: rnote-ui/data/ui/settingspanel.ui:176
+msgid "A2"
+msgstr "А2"
+
+#: rnote-ui/data/ui/settingspanel.ui:177
+msgid "US letter"
+msgstr "Писмо од САД"
+
+#: rnote-ui/data/ui/settingspanel.ui:178
+msgid "US legal"
+msgstr "Правен документ на САД"
+
+#: rnote-ui/data/ui/settingspanel.ui:179
+msgid "Custom"
+msgstr "Посебен"
+
+#: rnote-ui/data/ui/settingspanel.ui:187
+msgid "Orientation"
+msgstr "Насока"
+
+#: rnote-ui/data/ui/settingspanel.ui:188
+msgid "Set the format orientation"
+msgstr "Одбери ја насоката на формата"
+
+#: rnote-ui/data/ui/settingspanel.ui:200
+msgid "Portrait"
+msgstr "Вертикално (портрет)"
+
+#: rnote-ui/data/ui/settingspanel.ui:206
+msgid "Landscape"
+msgstr "Хоризонтално"
+
+#: rnote-ui/data/ui/settingspanel.ui:216
+msgid "Width"
+msgstr "Ширина"
+
+#: rnote-ui/data/ui/settingspanel.ui:217
+msgid "Set the format width"
+msgstr "Одбери ја ширината на формата"
+
+#: rnote-ui/data/ui/settingspanel.ui:230
+msgid "Height"
+msgstr "Висина"
+
+#: rnote-ui/data/ui/settingspanel.ui:231
+msgid "Set the format height"
+msgstr "Одбери ја висината на формата"
+
+#: rnote-ui/data/ui/settingspanel.ui:244
+msgid "DPI"
+msgstr "ТПИ"
+
+#: rnote-ui/data/ui/settingspanel.ui:245
+msgid "Set the DPI (dots per inch). Defaults to 96"
+msgstr "Одбери ТПИ (точки по инч). Вообичаено е 96"
+
+#: rnote-ui/data/ui/settingspanel.ui:268
+msgid "Revert"
+msgstr "Врати"
+
+#: rnote-ui/data/ui/settingspanel.ui:290
+msgid "Document background"
+msgstr "Позадина на документ"
+
+#: rnote-ui/data/ui/settingspanel.ui:294
+msgid "Set the background color"
+msgstr "Одреди ја позадинската боја"
+
+#: rnote-ui/data/ui/settingspanel.ui:311
+msgid "Pattern"
+msgstr "Шара"
+
+#: rnote-ui/data/ui/settingspanel.ui:312
+msgid "Choose a background pattern"
+msgstr "Одбери ја позадинската шара"
+
+#: rnote-ui/data/ui/settingspanel.ui:316
+msgid "None"
+msgstr "Ништо"
+
+#: rnote-ui/data/ui/settingspanel.ui:317
+msgid "Lines"
+msgstr "Линии"
+
+#: rnote-ui/data/ui/settingspanel.ui:318
+msgid "Grid"
+msgstr "Мрежа"
+
+#: rnote-ui/data/ui/settingspanel.ui:319
+msgid "Dots"
+msgstr "Точки"
+
+#: rnote-ui/data/ui/settingspanel.ui:327
+msgid "Pattern Color"
+msgstr "Боја на шарата"
+
+#: rnote-ui/data/ui/settingspanel.ui:328
+msgid "Set the background pattern color"
+msgstr "Одреди ја бојата на позадинската шара"
+
+#: rnote-ui/data/ui/settingspanel.ui:345
+msgid "Pattern Width"
+msgstr "Ширина на шара"
+
+#: rnote-ui/data/ui/settingspanel.ui:346
+msgid "Set the background pattern width"
+msgstr "Одреди ја ширината на позадинската шара"
+
+#: rnote-ui/data/ui/settingspanel.ui:359
+msgid "Pattern Height"
+msgstr "Висина на шарата"
+
+#: rnote-ui/data/ui/settingspanel.ui:360
+msgid "Set the background pattern height"
+msgstr "Одреди ја висината на позадинската шара"
+
+#: rnote-ui/data/ui/settingspanel.ui:376
+msgid "Button Shortcuts"
+msgstr "Копчиња-кратенки"
+
+#: rnote-ui/data/ui/settingspanel.ui:379
+msgid "Stylus primary button action"
+msgstr "Примарна акција на пенкалото"
+
+#: rnote-ui/data/ui/settingspanel.ui:380
+msgid "Set the action for the primary stylus button"
+msgstr "Одреди ја акцијата за првото копче на пенкалото"
+
+#: rnote-ui/data/ui/settingspanel.ui:391
+msgid "Stylus secondary button action"
+msgstr "Секундарна акција на пенкалото"
+
+#: rnote-ui/data/ui/settingspanel.ui:392
+msgid "Set the action for the secondary stylus button"
+msgstr "Одреди ја акцијата за второто копче на пенкалото"
+
+#: rnote-ui/data/ui/settingspanel.ui:403
+msgid "Mouse secondary button action"
+msgstr "Акција на второто копче на глувчето"
+
+#: rnote-ui/data/ui/settingspanel.ui:404
+msgid "Set the action for the secondary mouse button"
+msgstr "Одреди ја акцијата на второто копче на глувчето"
+
+#: rnote-ui/data/ui/shortcuts.ui:11
+msgctxt "shortcut window"
+msgid "General"
+msgstr "Општо"
+
+#: rnote-ui/data/ui/shortcuts.ui:14
+msgctxt "shortcut window"
+msgid "Show keyboard shortcuts"
+msgstr "Покажи ги кратенките"
+
+#: rnote-ui/data/ui/shortcuts.ui:20
+msgctxt "shortcut window"
+msgid "Close the active window"
+msgstr "Затвори го активниот прозорец"
+
+#: rnote-ui/data/ui/shortcuts.ui:26
+msgctxt "shortcut window"
+msgid "Quit the application"
+msgstr "Затвори ја апликацијата"
+
+#: rnote-ui/data/ui/shortcuts.ui:32
+msgctxt "shortcut window"
+msgid "Open the canvas menu"
+msgstr "Отвори го менито за платното"
+
+#: rnote-ui/data/ui/shortcuts.ui:38
+msgctxt "shortcut window"
+msgid "Open the app menu"
+msgstr "Отвори го апликациското мени"
+
+#: rnote-ui/data/ui/shortcuts.ui:44
+msgctxt "shortcut window"
+msgid "Toggle fullscreen"
+msgstr "Влези / излези од приказ на цел екран"
+
+#: rnote-ui/data/ui/shortcuts.ui:52
+msgctxt "shortcut window"
+msgid "Navigation"
+msgstr "Насочување"
+
+#: rnote-ui/data/ui/shortcuts.ui:55 rnote-ui/data/ui/shortcuts.ui:61
+msgctxt "shortcut window"
+msgid "Zoom in"
+msgstr "Доближи"
+
+#: rnote-ui/data/ui/shortcuts.ui:67 rnote-ui/data/ui/shortcuts.ui:73
+msgctxt "shortcut window"
+msgid "Zoom out"
+msgstr "Оддалечи"
+
+#: rnote-ui/data/ui/shortcuts.ui:81
+msgctxt "shortcut window"
+msgid "Document"
+msgstr "Документ"
+
+#: rnote-ui/data/ui/shortcuts.ui:84
+msgctxt "shortcut window"
+msgid "New document"
+msgstr "Нов документ"
+
+#: rnote-ui/data/ui/shortcuts.ui:90
+msgctxt "shortcut window"
+msgid "Open document"
+msgstr "Отвори документ"
+
+#: rnote-ui/data/ui/shortcuts.ui:96
+msgctxt "shortcut window"
+msgid "Save document"
+msgstr "Зачувај документ"
+
+#: rnote-ui/data/ui/shortcuts.ui:102
+msgctxt "shortcut window"
+msgid "Save document as"
+msgstr "Зачувај документ како"
+
+#: rnote-ui/data/ui/shortcuts.ui:108
+msgctxt "shortcut window"
+msgid "Clear document"
+msgstr "Избриши документ"
+
+#: rnote-ui/data/ui/shortcuts.ui:114
+msgctxt "shortcut window"
+msgid "Print document"
+msgstr "Испечати документ"
+
+#: rnote-ui/data/ui/shortcuts.ui:120
+msgctxt "shortcut window"
+msgid "Import file"
+msgstr "Внеси датотека"
+
+#: rnote-ui/data/ui/shortcuts.ui:126
+msgctxt "shortcut window"
+msgid "Drawing"
+msgstr "Цртање"
+
+#: rnote-ui/data/ui/shortcuts.ui:129
+msgctxt "shortcut window"
+msgid "Copy into clipboard"
+msgstr "Копирај кај привремена меморија"
+
+#: rnote-ui/data/ui/shortcuts.ui:135
+msgctxt "shortcut window"
+msgid "Paste clipboard"
+msgstr "Налепи од привремената меморија"
+
+#: rnote-ui/data/ui/shortcuts.ui:141
+msgctxt "shortcut window"
+msgid "Undo"
+msgstr "Поврат"
+
+#: rnote-ui/data/ui/shortcuts.ui:147
+msgctxt "shortcut window"
+msgid "Redo"
+msgstr "Повтори"
+
+#: rnote-ui/data/ui/workspacebrowser.ui:49
+msgid "Move directory up"
+msgstr "Придвижи ја папката нагоре"
+
+#: rnote-ui/data/ui/workspacebrowser.ui:80
+msgid "Workspace directory actions"
+msgstr "Акции за работна папка"
+
+#: rnote-ui/data/ui/workspacebrowser.ui:165
+msgid "Add workspace"
+msgstr "Додај работна површина"
+
+#: rnote-ui/data/ui/workspacebrowser.ui:171
+msgid "Remove workspace"
+msgstr "Одстрани работна површина"
+
+#: rnote-ui/data/ui/workspacebrowser.ui:195
+msgid "Create Directory"
+msgstr "Создај папка"
+
+#: rnote-ui/data/ui/penssidebar/brushpage.ui:33
+msgid "Brush style"
+msgstr "Вид на четка"
+
+#: rnote-ui/data/ui/penssidebar/brushpage.ui:57
+msgid "Brush styles"
+msgstr "Видови на четки"
+
+#: rnote-ui/data/ui/penssidebar/brushpage.ui:75
+msgid "Marker"
+msgstr "Означувач"
+
+#: rnote-ui/data/ui/penssidebar/brushpage.ui:76
+msgid "Mark underneath other brush strokes"
+msgstr "Означи под другите потези со четка"
+
+#: rnote-ui/data/ui/penssidebar/brushpage.ui:87
+msgid "Solid"
+msgstr "Полно"
+
+#: rnote-ui/data/ui/penssidebar/brushpage.ui:88
+msgid "Draw solid color strokes"
+msgstr "Цртај полни обоени линии"
+
+#: rnote-ui/data/ui/penssidebar/brushpage.ui:99
+msgid "Textured"
+msgstr "Текстурирано"
+
+#: rnote-ui/data/ui/penssidebar/brushpage.ui:100
+msgid "Draw textured strokes"
+msgstr "Цртај текстурирани линии"
+
+#: rnote-ui/data/ui/penssidebar/brushpage.ui:123
+#: rnote-ui/data/ui/penssidebar/brushpage.ui:140
+msgid "Brush configuration"
+msgstr "Нагодувања за четката"
+
+#: rnote-ui/data/ui/penssidebar/brushpage.ui:149
+msgid "Path modelling"
+msgstr "Моделирање на патека"
+
+#: rnote-ui/data/ui/penssidebar/brushpage.ui:167
+msgid "Simple"
+msgstr "Едноставно"
+
+#: rnote-ui/data/ui/penssidebar/brushpage.ui:168
+msgid "Produces line segments from the raw input.\n"
+msgstr "Произведува линијски делчиња од суровиот внес.\n"
+
+#: rnote-ui/data/ui/penssidebar/brushpage.ui:174
+msgid "Curved"
+msgstr "Закривено"
+
+#: rnote-ui/data/ui/penssidebar/brushpage.ui:175
+msgid "Produces smooth, curved segments.\n"
+msgstr "Создава мазни, закривени делчиња.\n"
+
+#: rnote-ui/data/ui/penssidebar/brushpage.ui:181
+msgid "Modeled"
+msgstr "Моделирано"
+
+#: rnote-ui/data/ui/penssidebar/brushpage.ui:182
+msgid ""
+"Produces a modeled path with physics based algorithms.\n"
+"Results in the best looking handwriting."
+msgstr ""
+"Создава моделирана патека преку алгоритми базирани на физика.\n"
+"Резултира во најдобар ракопис."
+
+#: rnote-ui/data/ui/penssidebar/brushpage.ui:191
+msgid "Solid style"
+msgstr "Полна линија"
+
+#: rnote-ui/data/ui/penssidebar/brushpage.ui:194
+msgid "Pressure curve"
+msgstr "Крива на притисок"
+
+#: rnote-ui/data/ui/penssidebar/brushpage.ui:195
+msgid "Choose a pressure curve"
+msgstr "Одбери крива на притисок"
+
+#: rnote-ui/data/ui/penssidebar/brushpage.ui:199
+msgid "Constant"
+msgstr "Постојана"
+
+#: rnote-ui/data/ui/penssidebar/brushpage.ui:200
+msgid "Linear"
+msgstr "Линеарна"
+
+#: rnote-ui/data/ui/penssidebar/brushpage.ui:201
+msgid "Square root"
+msgstr "Квадратен корен"
+
+#: rnote-ui/data/ui/penssidebar/brushpage.ui:202
+msgid "Cubic root"
+msgstr "Кубен корен"
+
+#: rnote-ui/data/ui/penssidebar/brushpage.ui:203
+msgid "Quadratic Parabola"
+msgstr "Квадратна парабола"
+
+#: rnote-ui/data/ui/penssidebar/brushpage.ui:204
+msgid "Cubic Parabola"
+msgstr "Кубна парабола"
+
+#: rnote-ui/data/ui/penssidebar/brushpage.ui:215
+msgid "Textured style"
+msgstr "Вид на текстурирање"
+
+#: rnote-ui/data/ui/penssidebar/brushpage.ui:218
+msgid "Density"
+msgstr "Густина"
+
+#: rnote-ui/data/ui/penssidebar/brushpage.ui:219
+msgid "The density is the amount of dots per 10x10 area"
+msgstr "Густината е бројот на точки на површина од 10х10"
+
+#: rnote-ui/data/ui/penssidebar/brushpage.ui:234
+msgid "Stroke dots radii"
+msgstr "Радиус на точките"
+
+#: rnote-ui/data/ui/penssidebar/brushpage.ui:235
+msgid "The radii of the individual dots in the textured stroke"
+msgstr "Радиусот на поединечните точки во текстурираната црта"
+
+#: rnote-ui/data/ui/penssidebar/brushpage.ui:293
+msgid "Stroke dots position distribution"
+msgstr "Позиционен распоред на цртежните точки"
+
+#: rnote-ui/data/ui/penssidebar/brushpage.ui:294
+msgid "Choose a dots position probability distribution"
+msgstr "Одбери веројатносен распоред на позицијата на точките"
+
+#: rnote-ui/data/ui/penssidebar/brushpage.ui:298
+msgid "Uniform"
+msgstr "Воедначено"
+
+#: rnote-ui/data/ui/penssidebar/brushpage.ui:299
+msgid "Normal"
+msgstr "Нормално"
+
+#: rnote-ui/data/ui/penssidebar/brushpage.ui:300
+msgid "Exponential"
+msgstr "Експоненцијално"
+
+#: rnote-ui/data/ui/penssidebar/brushpage.ui:301
+msgid "Reverse Exponential"
+msgstr "Обратно експоненцијално"
+
+#: rnote-ui/data/ui/penssidebar/eraserpage.ui:34
+msgid "Trash strokes"
+msgstr "Расипани црти"
+
+#: rnote-ui/data/ui/penssidebar/eraserpage.ui:51
+msgid "Split strokes"
+msgstr "Подели црти"
+
+#: rnote-ui/data/ui/penssidebar/selectorpage.ui:34
+msgid "Selecting with a polygon"
+msgstr "Одбирање преку полигон"
+
+#: rnote-ui/data/ui/penssidebar/selectorpage.ui:51
+msgid "Selecting with a rectangle"
+msgstr "Одбирање преку правоаголник"
+
+#: rnote-ui/data/ui/penssidebar/selectorpage.ui:67
+msgid "Selecting apiece"
+msgstr "Одбирање по едно парче"
+
+#: rnote-ui/data/ui/penssidebar/selectorpage.ui:83
+msgid "Select intersecting path"
+msgstr "Одбери патека на пресек"
+
+#: rnote-ui/data/ui/penssidebar/selectorpage.ui:110
+msgid "Lock aspectratio while resizing the selection"
+msgstr "Заклучи го соодносот при предимензионирање"
+
+#: rnote-ui/data/ui/penssidebar/selectorpage.ui:124
+msgid "Select all strokes"
+msgstr "Одбери ги сите црти"
+
+#: rnote-ui/data/ui/penssidebar/selectorpage.ui:139
+msgid "Deselect all strokes"
+msgstr "Онебери ги сите црти"
+
+#: rnote-ui/data/ui/penssidebar/selectorpage.ui:154
+msgid "Duplicate selection"
+msgstr "Удвои го одбраното"
+
+#: rnote-ui/data/ui/penssidebar/selectorpage.ui:169
+msgid "Delete selection"
+msgstr "Избриши го одбраното"
+
+#: rnote-ui/data/ui/penssidebar/selectorpage.ui:187
+msgid "Paste from Clipboard"
+msgstr "Залепи од привремената меморија"
+
+#: rnote-ui/data/ui/penssidebar/shaperpage.ui:33
+msgid "Shaper style"
+msgstr "Вид на оформувач"
+
+#: rnote-ui/data/ui/penssidebar/shaperpage.ui:57
+msgid "Shaper styles"
+msgstr "Видови на оформувач(и)"
+
+#: rnote-ui/data/ui/penssidebar/shaperpage.ui:75
+msgid "Smooth"
+msgstr "Мазно"
+
+#: rnote-ui/data/ui/penssidebar/shaperpage.ui:86
+msgid "Rough"
+msgstr "Грубо"
+
+#: rnote-ui/data/ui/penssidebar/shaperpage.ui:109
+#: rnote-ui/data/ui/penssidebar/shaperpage.ui:126
+msgid "Shape configuration"
+msgstr "Распоред на форма"
+
+#: rnote-ui/data/ui/penssidebar/shaperpage.ui:136
+msgid "Rough style"
+msgstr "Груб вид"
+
+#: rnote-ui/data/ui/penssidebar/shaperpage.ui:139
+msgid "Roughness"
+msgstr "Грубост"
+
+#: rnote-ui/data/ui/penssidebar/shaperpage.ui:140
+msgid ""
+"Indicating how rough the drawing is. 0.0 is a smooth line. Defaults to 1.0"
+msgstr ""
+"Покажува колку е грубо цртањето. 0,0 е мазна линија. Вообичаено е на 1,0"
+
+#: rnote-ui/data/ui/penssidebar/shaperpage.ui:155
+msgid "Bowing"
+msgstr "Кривење"
+
+#: rnote-ui/data/ui/penssidebar/shaperpage.ui:156
+msgid ""
+"How curvy the lines are when drawing a rough shape. 0.0 is a straight line. "
+"Defaults to 1.0"
+msgstr ""
+"Колку ќе бидат искривени линиите кога се црта груба форма. 0,0 е права "
+"линија. Вообичаено е 1,0"
+
+#: rnote-ui/data/ui/penssidebar/shaperpage.ui:171
+msgid "Curve step count"
+msgstr "Број на чекори во кривула"
+
+#: rnote-ui/data/ui/penssidebar/shaperpage.ui:172
+msgid "How many steps make up a curve. Defaults to 12"
+msgstr "Колку чекори има во кривула. Вообичаено е 12"
+
+#: rnote-ui/data/ui/penssidebar/shaperpage.ui:187
+msgid "Multistroke"
+msgstr "Повеќе црти"
+
+#: rnote-ui/data/ui/penssidebar/shaperpage.ui:188
+msgid "Multiple stroke generation for a sketched look. Defaults to true"
+msgstr ""
+"Оставање на повеќе црти истовремено, како да се скицира. Вообичаено е "
+"овозможено"
+
+#: rnote-ui/data/ui/penssidebar/shaperpage.ui:230
+#: rnote-ui/data/ui/penssidebar/shaperpage.ui:254
+msgid "Shape builders"
+msgstr "Создавање на форма"
+
+#: rnote-ui/data/ui/penssidebar/shaperpage.ui:272
+msgid "Line"
+msgstr "Линија"
+
+#: rnote-ui/data/ui/penssidebar/shaperpage.ui:283
+msgid "Rectangle"
+msgstr "Правоаголник"
+
+#: rnote-ui/data/ui/penssidebar/shaperpage.ui:294
+msgid "Ellipse"
+msgstr "Елипса"
+
+#: rnote-ui/data/ui/penssidebar/shaperpage.ui:305
+msgid "Ellipse with foci"
+msgstr "Елипса со фокус"
+
+#: rnote-ui/data/ui/penssidebar/shaperpage.ui:316
+msgid "Quadratic bezier curve"
+msgstr "Квадратна безиерна кривула"
+
+#: rnote-ui/data/ui/penssidebar/shaperpage.ui:327
+msgid "Cubic bezier curve"
+msgstr "Кубна безиерна кривула"
+
+#: rnote-ui/data/ui/penssidebar/shaperpage.ui:350
+#: rnote-ui/data/ui/penssidebar/shaperpage.ui:367
+msgid "Constraints"
+msgstr "Ограничувања"
+
+#: rnote-ui/data/ui/penssidebar/shaperpage.ui:384
+msgid "Enabled"
+msgstr "Овозможено"
+
+#: rnote-ui/data/ui/penssidebar/shaperpage.ui:385
+msgid ""
+"Hold Ctrl to temporarily enable/disable constraints\n"
+"when this switch is off/on"
+msgstr ""
+"Држи CTRL за да привремено овозможиш / оневозможиш \n"
+"ограничувања кога оваа опција е исклучена / вклучена"
+
+#: rnote-ui/data/ui/penssidebar/shaperpage.ui:396
+msgid "1:1"
+msgstr "1:1"
+
+#: rnote-ui/data/ui/penssidebar/shaperpage.ui:406
+msgid "3:2"
+msgstr "3:2"
+
+#: rnote-ui/data/ui/penssidebar/shaperpage.ui:416
+msgid "Golden ratio (1:1.618)"
+msgstr "Златен пресек (1:1,618)"
+
+#: rnote-ui/data/ui/penssidebar/toolspage.ui:32
+msgid "Insert vertical space"
+msgstr "Внеси вертикален простор"
+
+#: rnote-ui/data/ui/penssidebar/toolspage.ui:48
+msgid "Drag stroke elements based on proximity"
+msgstr "Цртај ги деловите на цртата врз основа на близина"
+
+#: rnote-ui/data/ui/penssidebar/toolspage.ui:65
+msgid "Offset the camera by dragging"
+msgstr "При влечење мрдај го погледот"
+
+#: rnote-ui/data/ui/penssidebar/typewriterpage.ui:28
+msgid ""
+"Font chooser\n"
+"(double-click, click on select\n"
+"or press Enter to select a new font)"
+msgstr ""
+"Одбирач на фонтови\n"
+"(двоен клик, клик при одбир\n"
+"или притисни Enter за да одбереш нов фонт)"
+
+#: rnote-ui/data/ui/penssidebar/typewriterpage.ui:113
+msgid "Pick and insert an emoji"
+msgstr "Одбери и внеси емоџи"
+
+#: rnote-ui/data/ui/penssidebar/typewriterpage.ui:142
+msgid "Reset text attributes"
+msgstr "Врати ги оригиналните одлики на текстот"
+
+#: rnote-ui/data/ui/penssidebar/typewriterpage.ui:148
+msgid "Bold"
+msgstr "Задебелено"
+
+#: rnote-ui/data/ui/penssidebar/typewriterpage.ui:154
+msgid "Italic"
+msgstr "Закосено"
+
+#: rnote-ui/data/ui/penssidebar/typewriterpage.ui:160
+msgid "Underline"
+msgstr "Подцртано"
+
+#: rnote-ui/data/ui/penssidebar/typewriterpage.ui:166
+msgid "Strikethrough"
+msgstr "Прецртано"
+
+#: rnote-ui/data/ui/penssidebar/typewriterpage.ui:195
+msgid "Align left"
+msgstr "Порамни по лево"
+
+#: rnote-ui/data/ui/penssidebar/typewriterpage.ui:202
+msgid "Align center"
+msgstr "Порамни по средина"
+
+#: rnote-ui/data/ui/penssidebar/typewriterpage.ui:209
+msgid "Align right"
+msgstr "Порамни по десно"
+
+#: rnote-ui/data/ui/penssidebar/typewriterpage.ui:216
+msgid "Fill"
+msgstr "Порамни по двата раба"
+
+#. TRANSLATORS: 'Name <email@domain.com>' or 'Name https://website.example'
+#: rnote-ui/src/dialogs.rs:36
+msgid "translator-credits"
+msgstr "Андреј Дам. | Andrej Dam. <andrejdam@protonmail.com>"
+
+#: rnote-ui/src/dialogs.rs:130 rnote-ui/src/dialogs.rs:179
+#: rnote-ui/src/dialogs.rs:239 rnote-ui/src/dialogs.rs:659
+#: rnote-ui/src/appwindow/mod.rs:456
+#: rnote-ui/src/appwindow/appwindowactions.rs:654
+msgid "Saving document failed."
+msgstr "Зачувувањето на документот беше неуспешно."
+
+#: rnote-ui/src/dialogs.rs:221 rnote-ui/src/dialogs.rs:586
+msgid "Opening file failed."
+msgstr "Отворањето на датотеката беше неуспешно."
+
+#: rnote-ui/src/dialogs.rs:311
+msgid "- no file name -"
+msgstr "- нема име на датотека -"
+
+#: rnote-ui/src/dialogs.rs:316
+msgid "- no title -"
+msgstr "- нема наслов -"
+
+#: rnote-ui/src/dialogs.rs:319
+msgid "- no author -"
+msgstr "- нема автор -"
+
+#: rnote-ui/src/dialogs.rs:323
+msgid "- no date -"
+msgstr "- нема датум -"
+
+#: rnote-ui/src/dialogs.rs:330
+msgid "File name:"
+msgstr "Име на датотека:"
+
+#: rnote-ui/src/dialogs.rs:334
+msgid "Title:"
+msgstr "Наслов:"
+
+#: rnote-ui/src/dialogs.rs:338
+msgid "Author:"
+msgstr "Автор:"
+
+#: rnote-ui/src/dialogs.rs:342
+msgid "Modification date:"
+msgstr "Датум на промена:"
+
+#: rnote-ui/src/dialogs.rs:346
+msgid "Pages:"
+msgstr "Страници:"
+
+#: rnote-ui/src/dialogs.rs:389 rnote-ui/src/appwindow/imexport.rs:147
+msgid "Opening PDF file failed."
+msgstr "Отворањето на PDF-от беше неуспешно."
+
+#: rnote-ui/src/dialogs.rs:554
+msgid ".rnote / .xopp File"
+msgstr ".rnote / .xopp датотека"
+
+#: rnote-ui/src/dialogs.rs:557
+msgid "Open file"
+msgstr "Отвори датотека"
+
+#: rnote-ui/src/dialogs.rs:611
+msgid ".rnote file"
+msgstr ".rnote датотека"
+
+#: rnote-ui/src/dialogs.rs:614
+msgid "Save document as"
+msgstr "Зачувај го документот како"
+
+#: rnote-ui/src/dialogs.rs:661
+msgid "Saved document successfully."
+msgstr "Документот е успешно зачуван."
+
+#: rnote-ui/src/dialogs.rs:689
+msgid "PNG / SVG / JPG / PDF file"
+msgstr "PNG / SVG / JPG / PDF датотека"
+
+#: rnote-ui/src/dialogs.rs:734 rnote-ui/src/dialogs.rs:858
+msgid "SVG file"
+msgstr "SVG датотека"
+
+#: rnote-ui/src/dialogs.rs:737 rnote-ui/src/dialogs.rs:799
+msgid "Export Selection"
+msgstr "Извади го одбраното"
+
+#: rnote-ui/src/dialogs.rs:740 rnote-ui/src/dialogs.rs:802
+#: rnote-ui/src/dialogs.rs:864 rnote-ui/src/dialogs.rs:925
+#: rnote-ui/src/dialogs.rs:986 rnote-ui/src/dialogs.rs:1046
+#: rnote-ui/src/dialogs.rs:1108
+msgid "Export"
+msgstr "Извади"
+
+#: rnote-ui/src/dialogs.rs:774
+msgid "Export selection as SVG failed."
+msgstr "Неуспешно вадење на одбраното како SVG."
+
+#: rnote-ui/src/dialogs.rs:776
+msgid "Exported selection as SVG successfully."
+msgstr "Успешно вадење на одбраното како SVG."
+
+#: rnote-ui/src/dialogs.rs:796
+msgid "PNG file"
+msgstr "PNG датотека"
+
+#: rnote-ui/src/dialogs.rs:836
+msgid "Export selection as PNG failed."
+msgstr "Неуспешно вадење на одбраното како PNG."
+
+#: rnote-ui/src/dialogs.rs:838
+msgid "Exported selection as PNG successfully."
+msgstr "Успешно вадење на одбраното како PNG."
+
+#: rnote-ui/src/dialogs.rs:861 rnote-ui/src/dialogs.rs:922
+#: rnote-ui/src/dialogs.rs:983
+msgid "Export document"
+msgstr "Извади документ"
+
+#: rnote-ui/src/dialogs.rs:895
+msgid "Export document as SVG failed."
+msgstr "Неуспешно вадење на документот како SVG."
+
+#: rnote-ui/src/dialogs.rs:897
+msgid "Exported document as SVG successfully."
+msgstr "Успешно вадење на документот како SVG."
+
+#: rnote-ui/src/dialogs.rs:919
+msgid "PDF file"
+msgstr "PDF датотека"
+
+#: rnote-ui/src/dialogs.rs:956
+msgid "Export document as PDF failed."
+msgstr "Неуспешно вадење на документот како PDF."
+
+#: rnote-ui/src/dialogs.rs:958
+msgid "Exported document as PDF successfully."
+msgstr "Успешно вадење на документот како PDF."
+
+#: rnote-ui/src/dialogs.rs:980
+msgid ".xopp file"
+msgstr ".xopp датотека"
+
+#: rnote-ui/src/dialogs.rs:1017
+msgid "Exporting document as .xopp failed."
+msgstr "Неуспешно вадење во .xopp."
+
+#: rnote-ui/src/dialogs.rs:1019
+msgid "Exported document as .xopp successfully."
+msgstr "Успешно вадење во .xopp."
+
+#: rnote-ui/src/dialogs.rs:1040 rnote-ui/src/dialogs.rs:1102
+msgid "JSON file"
+msgstr "JSON датотека"
+
+#: rnote-ui/src/dialogs.rs:1079
+msgid "Export engine state failed."
+msgstr "Неуспешно вадење на внатрешната состојба."
+
+#: rnote-ui/src/dialogs.rs:1081
+msgid "Exported engine state successfully."
+msgstr "Успешно вадење на внатрешната состојба."
+
+#: rnote-ui/src/dialogs.rs:1143
+msgid "Export engine config failed."
+msgstr "Неуспешно вадење на внатрешните нагодувања."
+
+#: rnote-ui/src/dialogs.rs:1145
+msgid "Exported engine config successfully."
+msgstr "Успешно вадење на внатрешните нагодувања."
+
+#: rnote-ui/src/appwindow/imexport.rs:71
+msgid "Opening .rnote file failed."
+msgstr "Неуспешно отворање на .rnote датотеката."
+
+#: rnote-ui/src/appwindow/imexport.rs:90
+msgid "Opening .xopp file failed."
+msgstr "Неуспешно отворање на .xopp датотеката."
+
+#: rnote-ui/src/appwindow/imexport.rs:109
+msgid "Opening vector image file failed."
+msgstr "Неуспешно отворање на векторската датотека."
+
+#: rnote-ui/src/appwindow/imexport.rs:128
+msgid "Opening bitmap image file failed."
+msgstr "Неуспешно отворање на сликата."
+
+#: rnote-ui/src/appwindow/imexport.rs:164
+msgid "Error: Tried opening folder as file"
+msgstr "Грешка: Папка не може да се отвора како датотека"
+
+#: rnote-ui/src/appwindow/imexport.rs:173
+msgid "Failed to open file: Unsupported file type."
+msgstr "Неуспех: Неподдржан датотечен вид."
+
+#: rnote-ui/src/appwindow/appwindowactions.rs:771
+msgid "Printed document successfully"
+msgstr "Документот беше успешно испечатен"
+
+#: rnote-ui/src/appwindow/appwindowactions.rs:780
+msgid "Printing document failed"
+msgstr "Печатењето на документот беше неуспешно"
+
+#: rnote-ui/src/workspacebrowser/workspace_action/create_dir.rs:44
+msgid "New Directory name"
+msgstr "Име на новата папка"
