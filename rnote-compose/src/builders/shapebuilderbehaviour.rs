@@ -10,7 +10,7 @@ use super::Constraints;
 
 #[derive(Debug, Clone)]
 /// the builder progress
-pub enum BuilderProgress {
+pub enum ShapeBuilderProgress {
     /// in progress
     InProgress,
     /// emits shapes, but continue
@@ -35,7 +35,7 @@ pub trait ShapeBuilderBehaviour: std::fmt::Debug {
         event: PenEvent,
         now: Instant,
         constraints: Constraints,
-    ) -> BuilderProgress;
+    ) -> ShapeBuilderProgress;
 
     /// the bounds
     fn bounds(&self, style: &Style, zoom: f64) -> Option<AABB>;
