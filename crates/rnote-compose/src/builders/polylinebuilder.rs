@@ -12,7 +12,7 @@ use p2d::bounding_volume::{Aabb, BoundingVolume};
 use piet::RenderContext;
 use std::time::Instant;
 
-/// Line builder.
+/// Polyline builder.
 #[derive(Debug, Clone)]
 pub struct PolylineBuilder {
     /// Start position.
